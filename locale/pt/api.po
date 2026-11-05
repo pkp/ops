@@ -2,7 +2,7 @@
 # Carla Marques <carla.marques@usdb.uminho.pt>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-03 13:06+0000\n"
+"PO-Revision-Date: 2026-11-05 22:06+0000\n"
 "Last-Translator: Carla Marques <carla.marques@usdb.uminho.pt>\n"
 "Language-Team: Portuguese <http://translate.pkp.sfu.ca/projects/ops/api/pt/>"
 "\n"
@@ -34,3 +34,22 @@ msgstr "Apenas pode visualizar servidores que foram ativados."
 
 msgid "api.contexts.403.notAllowed"
 msgstr "Não tem permissões para visualizar este servidor."
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr ""
+"não existe qualquer agência de registo de DOI configurada para este servidor."
+
+msgid "api.dois.400.contextsNotMatched"
+msgstr "O DOI solicitado não faz parte deste servidor."
+
+msgid "api.contexts.403.requiresContext"
+msgstr "Não é possível editar este servidor a partir da API de todo o site."
+
+msgid "api.contexts.403.notAllowedEdit"
+msgstr "Não tem permissão para editar este servidor."
+
+msgid "api.contexts.403.notAllowedDelete"
+msgstr "Não tem permissão para eliminar este servidor."
+
+msgid "api.contexts.404.contextNotFound"
+msgstr "O servidor que requisitou não foi encontrado."
