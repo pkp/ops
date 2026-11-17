@@ -1,3 +1,66 @@
 # Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-18 18:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/api/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "api.submissions.403.cantChangeContext"
+msgstr "Материалдын серверин өзгөртүүгө болбойт."
+
+msgid "api.contexts.403.requestedDisabledContexts"
+msgstr "Иштетилген серверлерди гана көрө аласыз."
+
+msgid "api.contexts.403.notAllowed"
+msgstr "Бул серверди көрүүгө уруксатыңыз жок."
+
+msgid "api.contexts.403.requiresContext"
+msgstr "Бул серверди сайт боюнча жалпы API'ден түзөтө албайсыз."
+
+msgid "api.contexts.403.notAllowedDelete"
+msgstr "Бул серверди өчүрүүгө уруксатыңыз жок."
+
+msgid "api.contexts.404.contextNotFound"
+msgstr "Сиз сураган сервер табылган жок."
+
+msgid "api.dois.400.noRegistrationAgencyConfigured"
+msgstr "Бул сервер үчүн DOI каттоо агенттиги жөндөлгөн эмес."
+
+msgid "api.emailTemplates.403.notAllowedChangeContext"
+msgstr "Бул электрондук кат үлгүсүн башка серверге көчүрүүгө уруксатыңыз жок."
+
+msgid "api.publications.403.submissionsDidNotMatch"
+msgstr "Сиз сураган версия бул материалга тиешелүү эмес."
+
+msgid "api.announcements.400.contextsNotMatched"
+msgstr "Сиз сураган жарыя бул серверге тиешелүү эмес."
+
+msgid "api.submissions.403.contextRequired"
+msgstr ""
+"Материал жөнөтүү же түзөтүү үчүн сервердин API пунктуна сурам жөнөтүшүңүз "
+"керек."
+
+msgid "api.contexts.403.contextsDidNotMatch"
+msgstr ""
+"Сервердин API'сине же сайт боюнча жалпы API'ге сурам жөнөтмөйүнчө бул "
+"серверди көрө же түзөтө албайсыз."
+
+msgid "api.contexts.403.notAllowedEdit"
+msgstr "Бул серверди түзөтүүгө уруксатыңыз жок."
+
+msgid "api.dois.400.contextsNotMatched"
+msgstr "Сиз сураган DOI бул серверге тиешелүү эмес."
+
+msgid "api.emails.403.disabled"
+msgstr ""
+"Электрондук почта аркылуу билдирүү функциясы бул сервер үчүн иштетилген эмес."
+
+msgid "api.submissionFiles.400.badRepresentationAssocType"
+msgstr ""
+"Бул файл этабындагы файлды жарыялоо файлы менен байланыштырууга болбойт."
