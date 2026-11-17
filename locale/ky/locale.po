@@ -1,3 +1,555 @@
 # Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-18 18:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/locale/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "context.select"
+msgstr "Башка серверге өтүү:"
+
+msgid "common.software"
+msgstr "Open Preprint Systems"
+
+msgid "navigation.browseByAuthor"
+msgstr "Автор боюнча"
+
+msgid "common.queue.long.submissionsUnassigned"
+msgstr "Дайындалбаган"
+
+msgid "doi.manager.settings.publications"
+msgstr "Препринттер"
+
+msgid "section.section"
+msgstr "Бөлүм"
+
+msgid "section.sections"
+msgstr "Бөлүмдөр"
+
+msgid "section.title"
+msgstr "Бөлүмдүн аталышы"
+
+msgid "section.abbreviation"
+msgstr "Кыскартма"
+
+msgid "section.description"
+msgstr "Бөлүм архивинин сыпаттамасы"
+
+msgid "category.categories"
+msgstr "Категориялар"
+
+msgid "common.publication"
+msgstr "Препринт"
+
+msgid "common.publications"
+msgstr "Препринттер"
+
+msgid "preprint.details"
+msgstr "Деталдар"
+
+msgid "preprint.abstract"
+msgstr "Аннотация"
+
+msgid "submissions.published"
+msgstr "Жайгаштырылган"
+
+msgid "submission.numberOfVersions"
+msgstr "Версиялар: {$numberOfVersions}"
+
+msgid "submission.dates"
+msgstr "Жөнөтүлгөн {$submitted} - Жайгаштырылган {$published}"
+
+msgid "context.contexts"
+msgstr "Серверлер"
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Бул серверде ролу жок колдонуучуларды да кошуу."
+
+msgid "user.register.otherContextRoles"
+msgstr "Төмөнкү ролдорду суроо."
+
+msgid "user.role.manager"
+msgstr "Менеджер"
+
+msgid "user.role.subEditor"
+msgstr "Модератор"
+
+msgid "user.role.subEditors"
+msgstr "Модераторлор"
+
+msgid "search.results.orderBy"
+msgstr "Натыйжаларды иреттөө"
+
+msgid "search.results.orderBy.date"
+msgstr "Жайгаштырылган дата"
+
+msgid "search.results.orderBy.server"
+msgstr "Сервердин аталышы"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Популярдуулук (акыркы ай)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Тиешелүүлүк"
+
+msgid "search.results.orderDir.asc"
+msgstr "Өсүү тартибинде"
+
+msgid "search.results.orderDir.desc"
+msgstr "Кемүү тартибинде"
+
+msgid "submission.layout.galley.remoteURL"
+msgstr "Тышкы сайттагы мазмундун URL дареги"
+
+msgid "user.register.form.missingContextConsent"
+msgstr ""
+"Катталып жаткан ар бир сервердин купуялуулук саясатына макулдугуңузду "
+"беришиңиз керек."
+
+msgid "user.register.form.missingSiteConsent"
+msgstr "Бул сайттын купуялуулук саясатына макулдугуңузду беришиңиз керек."
+
+msgid "search.searchFor"
+msgstr "Препринттерден издөө"
+
+msgid "site.noServers"
+msgstr "Жеткиликтүү серверлер жок."
+
+msgid "archive.archives"
+msgstr "Архивдер"
+
+msgid "about.contact"
+msgstr "Байланыш"
+
+msgid "about.aboutContext"
+msgstr "Сервер жөнүндө"
+
+msgid "about.submissions"
+msgstr "Материал жөнөтүү"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Кирүү"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Катталуу"
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} же {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Жаңы материал жөнөтүү"
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "күтүүдөгү материалдарыңызды көрүү"
+
+msgid "about.authorGuidelines"
+msgstr "Авторлор үчүн көрсөтмөлөр"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Материалды даярдоонун текшерүү тизмеси"
+
+msgid "about.copyrightNotice"
+msgstr "Автордук укук жөнүндө эскертүү"
+
+msgid "about.privacyStatement"
+msgstr "Купуялуулук саясаты"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "OPS/PKP системасы, платформасы жана иш агымы тууралуу кошумча маалымат."
+
+msgid "about.aboutSoftware"
+msgstr "Open Preprint Systems жөнүндө"
+
+msgid "help.goToEditPage"
+msgstr "{$sectionTitle} түзөтүү"
+
+msgid "installer.appInstallation"
+msgstr "OPS орнотуу"
+
+msgid "installer.updatingInstructions"
+msgstr ""
+"Эгер OPSтин бар орнотмосун жаңыртып жатсаңыз, улантуу үчүн <a href=\""
+"{$upgradeUrl}\">бул жерди басыңыз</a>."
+
+msgid "about.aboutOPSServer"
+msgstr ""
+"Бул сервер Open Preprint Systems {$opsVersion} программасын колдонот. Бул "
+"Public Knowledge Project тарабынан иштелип чыккан, колдоого алынган жана GNU "
+"General Public License лицензиясы боюнча акысыз таратылган ачык булактуу "
+"препринт серверин башкаруу программасы. <a href=\"https://pkp.sfu.ca\""
+">Программа тууралуу кененирээк билүү</a> үчүн PKP сайтына кириңиз. Сервер "
+"жана препринттерди жөнөтүү боюнча суроолор менен түздөн-түз <a href=\""
+"{$contactUrl}\">серверге кайрылыңыз</a>."
+
+msgid "about.aboutOPSSite"
+msgstr ""
+"Бул сайт Open Preprint Systems {$opsVersion} программасын колдонот. Бул "
+"Public Knowledge Project тарабынан иштелип чыккан, колдоого алынган жана GNU "
+"General Public License лицензиясы боюнча акысыз таратылган ачык булактуу "
+"препринт серверин башкаруу программасы. <a href=\"https://pkp.sfu.ca\""
+">Программа тууралуу кененирээк билүү</a> үчүн PKP сайтына кириңиз. Сайттагы "
+"серверлер жана препринттерди жөнөтүү боюнча суроолор менен түздөн-түз сайтка "
+"кайрылыңыз."
+
+msgid "installer.localeSettingsInstructions"
+msgstr ""
+"Толук Unicode (UTF-8) колдоосу үчүн бардык символдор топтому жөндөөлөрүндө "
+"UTF-8 тандаңыз. Толук Unicode колдоосу PHP'нин <a href=\"https://www.php.net/"
+"mbstring\" target=\"_blank\">mbstring</a> китепканасын колдоо менен "
+"компиляцияланышын талап кыларын эске алыңыз (акыркы PHP орнотмолорунун "
+"көбүндө демейки боюнча иштетилген). Сервериңиз бул талаптарга жооп бербесе, "
+"кеңейтилген символдор топтомун колдонууда көйгөйлөр болушу мүмкүн.<br /><br /"
+">Сервериңиз учурда mbstring колдойт: <strong>{$supportsMBString}</strong>"
+
+msgid "installer.allowFileUploads"
+msgstr ""
+"Сервериңиз учурда файл жүктөөгө уруксат берет: "
+"<strong>{$allowFileUploads}</strong>"
+
+msgid "installer.maxFileUploadSize"
+msgstr ""
+"Сервериңиз учурда жүктөлүүчү файлдын эң чоң өлчөмүнө уруксат берет: "
+"<strong>{$maxFileUploadSize}</strong>"
+
+msgid "installer.localeInstructions"
+msgstr ""
+"Бул системада колдонула турган негизги тил. Бул жерде көрсөтүлбөгөн тилдерди "
+"колдоого кызыксаңыз, OPS документациясын караңыз."
+
+msgid "installer.installApplication"
+msgstr "Open Preprint Systems орнотуу"
+
+msgid "installer.upgradeApplication"
+msgstr "Open Preprint Systems жаңыртуу"
+
+msgid "log.editor.decision"
+msgstr ""
+"{$submissionId} препринти боюнча модератордун чечими ({$decision}) "
+"{$editorName} тарабынан катталды."
+
+msgid "log.editor.recommendation"
+msgstr ""
+"{$submissionId} препринти боюнча модератордун сунушу ({$decision}) "
+"{$editorName} тарабынан катталды."
+
+msgid "notification.type.newAnnouncement"
+msgstr "Жаңы жарыя түзүлдү."
+
+msgid "notification.type.reviewing"
+msgstr "Рецензиялоо окуялары"
+
+msgid "notification.type.awaitingRepresentations"
+msgstr "Жарыялоо файлдары күтүлүүдө."
+
+msgid "preprint.subject"
+msgstr "Ачкыч сөздөр"
+
+msgid "submissionGroup.assignedSubEditors"
+msgstr "Дайындалган модераторлор"
+
+msgid "context.current"
+msgstr "Учурдагы сервер:"
+
+msgid "navigation.skip.about"
+msgstr "Сервер жөнүндө бөлүмгө өтүү"
+
+msgid "common.queue.long.active"
+msgstr "Активдүү"
+
+msgid "submission.layout.galleyPublicIdentificationExists"
+msgstr "Жарыялоо файлынын жалпы идентификатору мурунтан бар."
+
+msgid "section.pathDescription"
+msgstr "Бөлүмдүн URL жолу. Боштуктун ордуна дефис (-) колдонуңуз."
+
+msgid "section.emptySection"
+msgstr "Бул бөлүмдө азырынча эч нерсе жайгаштырылган жок."
+
+msgid "preprint.pageTitle"
+msgstr "{$title} көрүнүшү"
+
+msgid "submission.search"
+msgstr "Препринт издөө"
+
+msgid "publication.galley.downloads"
+msgstr "Жүктөп алуулар: {$downloads}"
+
+msgid "context.context"
+msgstr "Сервер"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Суралган жарыялоо файлы табылган жок."
+
+msgid "user.register.contextsPrompt"
+msgstr "Бул сайттагы кайсы серверлерге катталууну каалайсыз?"
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Эгер рецензент болууну сурасаңыз, кызыккан тармактарыңызды киргизиңиз."
+
+msgid "installer.installationInstructions"
+msgstr ""
+"<h4>OPS версиясы {$version}</h4>\n"
+"<p>Public Knowledge Project'тин <strong>Open Preprint Systems</strong> "
+"программасын жүктөп алганыңыз үчүн рахмат. Улантуудан мурун бул программа "
+"менен келген <a href=\"{$baseUrl}/README.md\">README</a> файлын окуңуз. "
+"Public Knowledge Project жана анын программалык долбоорлору тууралуу "
+"кененирээк маалымат алуу үчүн <a href=\"https://pkp.sfu.ca/\" target=\"_blank"
+"\">PKP сайтына</a> кириңиз. Open Preprint Systems боюнча ката тууралуу "
+"билдирүүлөрүңүз же техникалык колдоо суроолоруңуз болсо, <a href=\"https"
+"://forum.pkp.sfu.ca\" target=\"_blank\">колдоо форумуна</a> кайрылыңыз же "
+"PKP'тин онлайн <a href=\"https://github.com/pkp/pkp-lib#issues\" target="
+"\"_blank\">каталарды каттоо системасына</a> кириңиз. Байланышуунун "
+"артыкчылыктуу жолу колдоо форуму болсо да, командага <a href=\"mailto:pkp."
+"contact@gmail.com\">pkp.contact@gmail.com</a> дарегине кат жазсаңыз "
+"болот.</p>\n"
+"\n"
+"<h4>Жаңыртуу</h4>\n"
+"<p>Эгер OPSтин бар орнотмосун жаңыртып жатсаңыз, улантуу үчүн <a href=\""
+"{$upgradeUrl}\">бул жерди басыңыз</a>.</p>\n"
+"\n"
+"<h4>Сунушталган системалык талаптар</h4>\n"
+"<ul>\n"
+"<li><a href=\"https://www.php.net\" target=\"_blank\">PHP</a> >= "
+"{$phpRequiredVersion}; сиз учурда PHP {$phpVersion}{$wrongPhpText} колдонуп "
+"жатасыз</li>\n"
+"<li><a href=\"https://www.mysql.com\" target=\"_blank\">MySQL</a> >= 4.1 же "
+"<a href=\"https://www.postgresql.org\" target=\"_blank\">PostgreSQL</a> >= 9."
+"1.5</li>\n"
+"<li><a href=\"https://httpd.apache.org\" target=\"_blank\">Apache</a> >= "
+"1.3.2x же >= 2.0.4x же Microsoft IIS 6</li>\n"
+"<li>Иштетүү системасы: жогорудагы программаларды колдогон каалаган ОС, анын "
+"ичинде <a href=\"https://www.linux.org/\" target=\"_blank\">Linux</a>, <a "
+"href=\"https://www.bsd.org\" target=\"_blank\">BSD</a>, <a href=\"https://www"
+".oracle.com/solaris/\" target=\"_blank\">Solaris</a>, <a href=\"https://www."
+"apple.com\" target=\"_blank\">Mac OS X</a>, <a href=\"https://www.microsoft."
+"com\">Windows</a></li>\n"
+"</ul>\n"
+"\n"
+"<p>PKP программа версияларынын жана платформалардын бардык мүмкүн болгон "
+"айкалыштарын текшерүүгө ресурстарга ээ болбогондуктан, туура иштөөгө же "
+"колдоого кепилдик берилбейт.</p>\n"
+"\n"
+"<p>Бул жөндөөлөрдү орнотуудан кийин OPSтин негизги каталогундагы <tt>config."
+"inc.php</tt> файлын түзөтүү же сайтты башкаруунун веб-интерфейсин колдонуу "
+"аркылуу өзгөртсө болот.</p>\n"
+"\n"
+"<h4>Колдоого алынган маалымат базасы системалары</h4>\n"
+"<p>OPS азырынча MySQL жана PostgreSQL системаларында гана текшерилген, бирок "
+"<a href=\"https://adodb.org\" target=\"_blank\">ADOdb</a> колдогон башка "
+"маалымат базасын башкаруу системалары да (толук же жарым-жартылай) иштеши "
+"мүмкүн. Альтернативдүү МББС үчүн шайкештик отчетторун жана/же код оңдоолорун "
+"OPS командасына жөнөтсө болот.</p>"
+
+msgid "submission.event.submissionSubmitted"
+msgstr "Препринт жөнөтүлдү"
+
+msgid "installer.preInstallationInstructions"
+msgstr ""
+"<h4>Орнотуудан мурунку кадамдар</h4><p>1. Төмөнкү файлдар жана каталогдор ("
+"жана алардын мазмуну) жазууга жеткиликтүү болушу керек:</p><ul> "
+"<li><tt>config.inc.php</tt> жазууга жеткиликтүү (милдеттүү эмес): "
+"{$writable_config}</li> <li><tt>public/</tt> жазууга жеткиликтүү: "
+"{$writable_public}</li> <li><tt>cache/</tt> жазууга жеткиликтүү: "
+"{$writable_cache}</li> <li><tt>cache/t_cache/</tt> жазууга жеткиликтүү: "
+"{$writable_templates_cache}</li> <li><tt>cache/t_compile/</tt> жазууга "
+"жеткиликтүү: {$writable_templates_compile}</li> <li><tt>cache/_db</tt> "
+"жазууга жеткиликтүү: {$writable_db_cache}</li></ul><p>2. Жүктөлгөн файлдарды "
+"сактоо үчүн каталог түзүлүп, жазууга жеткиликтүү кылынышы керек (төмөндөгү "
+"\"Файл жөндөөлөрүн\" караңыз).</p>"
+
+msgid "installer.upgradeInstructions"
+msgstr ""
+"<h4>OPS версиясы {$version}</h4>\n"
+"<p>Public Knowledge Project'тин <strong>Open Preprint Systems</strong> "
+"программасын жүктөп алганыңыз үчүн рахмат. Улантуудан мурун <a href=\""
+"{$baseUrl}/README.md\">README</a> файлын жана <a href=\"https://docs.pkp.sfu."
+"ca/dev/upgrade-guide)\">Жаңыртуу колдонмосун</a> окуңуз. Public Knowledge "
+"Project жана анын программалык долбоорлору тууралуу кененирээк маалымат алуу "
+"үчүн <a href=\"https://pkp.sfu.ca\" target=\"_blank\">PKP сайтына</a> "
+"кириңиз. Open Preprint Systems боюнча ката тууралуу билдирүүлөрүңүз же "
+"техникалык колдоо суроолоруңуз болсо, <a href=\"https://forum.pkp.sfu.ca\" "
+"target=\"_blank\">колдоо форумуна</a> кайрылыңыз же PKP'тин онлайн <a href="
+"\"https://github.com/pkp/pkp-lib/issues\" target=\"_blank\">каталарды каттоо "
+"системасына</a> кириңиз. Байланышуунун артыкчылыктуу жолу колдоо форуму "
+"болсо да, командага <a href=\"mailto:pkp.contact@gmail.com\">pkp."
+"contact@gmail.com</a> дарегине кат жазсаңыз болот.</p>\n"
+"<p>Улантуудан мурун маалымат базаңыздын, файлдар каталогуңуздун жана OPS "
+"орнотуу каталогуңуздун камдык көчүрмөсүн алуу <strong>катуу "
+"сунушталат</strong>.</p>\n"
+"<p>php.ini конфигурация файлыңыздагы max_execution_time директивасы жогорку "
+"чекке коюлганын текшериңиз. Эгер бул же башка убакыт чеги (мисалы, "
+"Apache'нин \"Timeout\" директивасы) жетип, жаңыртуу процесси үзгүлтүккө "
+"учураса, кол менен кийлигишүү талап кылынат.</p>"
+
+msgid "search.results.orderBy.preprint"
+msgstr "Препринттин аталышы"
+
+msgid "search.results.orderBy.author"
+msgstr "Автор"
+
+msgid "installer.additionalLocalesInstructions"
+msgstr ""
+"Бул системада колдоого алынуучу кошумча тилдерди тандаңыз. Бул тилдер сайтта "
+"жайгашкан серверлерге жеткиликтүү болот. Кошумча тилдерди сайтты башкаруу "
+"интерфейсинен каалаган убакта орнотсо да болот."
+
+msgid "installer.filesDirInstructions"
+msgstr ""
+"Жүктөлгөн файлдар сактала турган бар каталогдун толук жолун киргизиңиз. Бул "
+"каталогго вебден түздөн-түз кирүүгө мүмкүн болбошу керек. <strong>Орнотуудан "
+"мурун бул каталог бар экенин жана ага жазууга болорун текшериңиз.</strong> "
+"Windows жолдорунда түз сызык колдонулушу керек, мисалы \"C:/myserver/files\"."
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Популярдуулук (бардык убакыт)"
+
+msgid "installer.databaseSettingsInstructions"
+msgstr ""
+"OPS өз маалыматтарын сактоо үчүн SQL маалымат базасына кирүүнү талап кылат. "
+"Колдоого алынган маалымат базаларынын тизмеси үчүн жогорудагы системалык "
+"талаптарды караңыз. Төмөнкү талааларга маалымат базасына туташуу үчүн "
+"колдонула турган жөндөөлөрдү киргизиңиз."
+
+msgid "installer.overwriteConfigFileInstructions"
+msgstr ""
+"<h4>МААНИЛҮҮ!</h4><p>Орноткуч конфигурация файлын автоматтык түрдө кайра "
+"жаза алган жок. Системаны колдонуудан мурун <tt>config.inc.php</tt> файлын "
+"ылайыктуу текст редакторунда ачып, анын мазмунун төмөнкү текст талаасындагы "
+"мазмун менен алмаштырыңыз.</p>"
+
+msgid "installer.installationComplete"
+msgstr ""
+"<p>OPS орнотуу ийгиликтүү аяктады.</p>\n"
+"<p>Системаны колдонууну баштоо үчүн мурунку бетте киргизилген колдонуучу аты "
+"жана сырсөз менен <a href=\"{$loginUrl}\">кириңиз</a>.</p>\n"
+"<p>Коопсуздук эскертүүлөрүн жана келечектеги чыгарылыштар, жаңы плагиндер "
+"жана пландалган мүмкүнчүлүктөр тууралуу жаңылыктарды алуу үчүн <a href="
+"\"https://forum.pkp.sfu.ca\" target=\"_new\">коомчулук форумуна</a> кириңиз "
+"же <a href=\"https://pkp.sfu.ca/developer-newsletter\" target=\"_new\">иштеп "
+"чыгуучулар бюллетенине</a> жазылыңыз.</p>"
+
+msgid "manager.people.noAdministrativeRights"
+msgstr ""
+"Тилекке каршы, бул колдонуучуга карата администратордук укуктарыңыз жок. "
+"Мунун себеби мындай болушу мүмкүн: <ul> <li>Колдонуучу сайттын "
+"администратору</li> <li>Колдонуучу сиз башкарбаган серверлерде активдүү</li> "
+"</ul> Бул тапшырманы сайттын администратору аткарышы керек."
+
+msgid "installer.upgradeComplete"
+msgstr ""
+"<p>OPSти {$version} версиясына жаңыртуу ийгиликтүү аяктады.</"
+"p><p>config.inc.php конфигурация файлыңыздагы \"installed\" жөндөөсүн кайра "
+"<em>On</em> маанисине коюуну унутпаңыз.</p><p>Коопсуздук эскертүүлөрүн жана "
+"келечектеги чыгарылыштар, жаңы плагиндер жана пландалган мүмкүнчүлүктөр "
+"тууралуу жаңылыктарды алуу үчүн <a href=\"https://forum.pkp.sfu.ca\" target="
+"\"_new\">коомчулук форумуна</a> кириңиз же <a href=\"https://pkp.sfu.ca/"
+"developer-newsletter\" target=\"_new\">иштеп чыгуучулар бюллетенине</a> "
+"жазылыңыз.</p>"
+
+msgid "submission.layout.galley.remotelyHostedContent"
+msgstr "Бул жарыялоо файлы өзүнчө веб-сайтта жеткиликтүү болот."
+
+msgid "site.upgradeAvailable.admin"
+msgstr ""
+"OPSтин жаңы версиясы жеткиликтүү! Сиз учурда OPS {$currentVersion} колдонуп "
+"жатасыз. Эң акыркы версия: OPS {$latestVersion}. Эң акыркы версияны жүктөп "
+"алуу жана жаңыртуу көрсөтмөлөрүн табуу үчүн <a href=\"https://pkp.sfu.ca/ops/"
+"ops_download/\" target=\"_new\">бул баракка</a> кириңиз."
+
+msgid "site.upgradeAvailable.manager"
+msgstr ""
+"OPSтин жаңы версиясы жеткиликтүү! Сиз учурда OPS {$currentVersion} колдонуп "
+"жатасыз. Эң акыркы версия: OPS {$latestVersion}. Бул жаңы чыгарылыш тууралуу "
+"кабарлоо үчүн сайттын администраторуна ({$siteAdminName}, <a href=\"mailto"
+":{$siteAdminEmail}\">{$siteAdminEmail}</a>) кайрылыңыз. Кененирээк "
+"маалыматты <a href=\"https://pkp.sfu.ca/ops/ops_download/\" target=\"_new\""
+">бул жерден</a> табасыз."
+
+msgid "user.register.registrationDisabled"
+msgstr "Бул сервер учурда колдонуучуларды каттоону кабыл албайт."
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr ""
+"Ооба, маалыматтарымдын ушул сервердин <a href=\"{$privacyUrl}\" target="
+"\"_blank\">купуялуулук саясатына</a> ылайык чогултулушуна жана сакталышына "
+"макулмун."
+
+msgid "notification.type.submissionSubmitted"
+msgstr "\"{$title}\" аттуу жаңы препринт жөнөтүлдү."
+
+msgid "index.latestPreprints"
+msgstr "Акыркы препринттер"
+
+msgid "notification.type.submissions"
+msgstr "Материал окуялары"
+
+msgid "search.authorIndex"
+msgstr "Авторлор көрсөткүчүн карап чыгуу"
+
+msgid "search.authorDetails"
+msgstr "Автор тууралуу маалымат"
+
+msgid "notification.type.public"
+msgstr "Жалпыга ачык жарыялар"
+
+msgid "site.serverView"
+msgstr "Серверди көрүү"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Модератор дайындалышы керек болгон жаңы препринт жөнөтүлдү."
+
+msgid "user.authorization.noContext"
+msgstr "Контекстте сервер жок!"
+
+msgid "archive.archivesPageNumber"
+msgstr "Архивдер - {$pageNumber}-бет"
+
+msgid "notification.type.approveSubmission"
+msgstr "Бул материал учурда бекитүүнү күтүүдө."
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Бекитүү күтүлүүдө."
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Башка серверлерге катталуу"
+
+msgid "article.pageTitle"
+msgstr "{$title} көрүнүшү"
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Башка серверлерди жашыруу"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "\"{$serverName}\" индекстелүүдө"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Материал жөнөтүү үчүн {$login} же {$register}."
+
+msgid "search.cli.rebuildIndex.indexingByServerNotSupported"
+msgstr ""
+"Бул издөө ишке ашыруусу серверлер боюнча өзүнчө кайра индекстөөгө жол "
+"бербейт."
+
+msgid "catalog.sortBy"
+msgstr "Препринттердин ирээти"
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "<a href=\"{$url}\">{$name}</a> бөлүмүнө жаңы материал жөнөтүү."
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Бул категориядагы препринттерди кантип иреттөөнү тандаңыз."
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Материал жөнөтүү процессинин бир бөлүгү катары авторлор материалынын төмөнкү "
+"бардык пункттарга шайкештигин белгилеп чыгышы керек; бул көрсөтмөлөргө "
+"ылайык келбеген материалдар авторлорго кайтарылышы мүмкүн."
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OPS текшерүү жана жайгаштыруу процесси"
