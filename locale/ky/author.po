@@ -1,3 +1,57 @@
 # Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-18 18:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/author/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "author.submit.startHereLink"
+msgstr ""
+"Беш кадамдан турган материал жөнөтүү процессинин биринчи кадамына өтүү үчүн "
+"<a href=\"{$submitUrl}\" class=\"action\">бул жерди басыңыз</a>."
+
+msgid "author.submit.start"
+msgstr "Баштоо"
+
+msgid "author.submit.upload"
+msgstr "Материалды жүктөө"
+
+msgid "author.submit.metadata"
+msgstr "Метаберилиштерди киргизүү"
+
+msgid "author.submit.notAccepting"
+msgstr "Бул сервер учурда материалдарды кабыл албайт."
+
+msgid "author.submit.serverSection"
+msgstr "Сервердин бөлүмү"
+
+msgid "submission.submit.coverNote"
+msgstr "Модератор үчүн комментарийлер"
+
+msgid "author.submit.languageInstructions"
+msgstr ""
+"Англисче=en; Французча=fr; Испанча=es. <a href=\"https://www.loc.gov/"
+"standards/iso639-2/php/code_list.php\" target=\"_blank\">Кошумча коддор</a>."
+
+msgid "author.submit.form.abstractRequired"
+msgstr "Препринтиңиздин аннотациясын киргизиңиз."
+
+msgid "author.submit"
+msgstr "Жаңы материал"
+
+msgid "author.competingInterests"
+msgstr ""
+"Кызыкчылыктардын кагылышуусу <a target=\"_new\" class=\"action\" href=\""
+"{$competingInterestGuidelinesUrl}\">КК саясаты</a>"
+
+msgid "author.submit.nextSteps"
+msgstr "Кийинки кадамдар"
+
+msgid "author.submit.serverSectionDescription"
+msgstr "Препринттер сервердин бөлүмдөрүнүн бирине жөнөтүлүшү керек."
