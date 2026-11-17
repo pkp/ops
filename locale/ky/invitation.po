@@ -1,2 +1,81 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-18 18:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/invitation/"
+"ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} - OPS каттоо эсебин түзүү"
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "OPS каттоо эсебин түзүү"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Кабыл алуу жана OPSке өтүү"
+
+msgid "acceptInvitation.modal.title"
+msgstr "Сизге OPSте жаңы роль ыйгарылды"
+
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr ""
+"ORCID iD'иңизди ырастоону же аны өткөрүп жиберүүнү тандасаңыз болот. Азыр "
+"өткөрүп жиберсеңиз, ORCID iD'иңизди кийинчерээк OPSтеги профилиңизден "
+"ырастай аласыз"
+
+msgid "invitation.role.masthead"
+msgstr "Сервердин титулдук барагы"
+
+msgid "invitation.wizard.pageTitleDescription"
+msgstr "Сиз колдонуучуну OPSте роль алууга чакырып жатасыз"
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "Аларды OPSте роль алууга чакырсаңыз болот"
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Сервердин титулдук барагы"
+
+msgid "userInvitation.search.userFound"
+msgstr "Колдонуучу серверде мурунтан бар"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "Колдонуучунун бул серверде ролу жок"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Колдонуучуну электрондук почта дареги, колдонуучу аты же ORCID ID аркылуу "
+"издеңиз. Баштоо үчүн жок дегенде бир маалыматты киргизиңиз. Эгер колдонуучу "
+"жок болсо, аны роль алууга жана сервериңиздин бир бөлүгү болууга чакыра "
+"аласыз. Эгер колдонуучу системада мурунтан бар болсо, анын маалыматын көрүп, "
+"кошумча ролдорду алууга чакыра аласыз."
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr ""
+"Колдонуучуга чакыруу, кийинки кадамдар, сервердин GDPR саясаттары жана ORCID "
+"ырастоосу тууралуу билдирүү үчүн электрондук кат жөнөтүңүз"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr ""
+"OPS менен иштөөнү баштоо жана жаңы ролду кабыл алуу үчүн бизде каттоо эсебин "
+"түзүшүңүз керек. Бул үчүн колдонуучу атын жана сырсөздү киргизиңиз."
+
+msgid "acceptInvitation.detailsReview.stepDescription"
+msgstr "OPSтеги жаңы ролдоруңузду баштоо үчүн маалыматтарды карап чыгыңыз"
+
+msgid "acceptInvitation.modal.message"
+msgstr ""
+"OPSтеги жаңы ролуңуз менен куттуктайбыз! Эми сизге жаңы мүмкүнчүлүктөр "
+"жеткиликтүү болушу мүмкүн. Системаны түшүнүүгө жардам керек болсо, система "
+"боюнча жайгашкан \"Жардам\" баскычын басыңыз."
+
+msgid "userInvitation.modal.message"
+msgstr ""
+"{$email} OPSте жаңы ролго чакырылды. Колдонуучунун чечими тууралуу "
+"Колдонуучулар жана ролдор барагынан, OPS билдирүүлөрүңүздөн жана/же "
+"электрондук почтаңыздан маалымат ала аласыз"
