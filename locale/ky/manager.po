@@ -1,7 +1,7 @@
 # Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-18 18:06+0000\n"
+"PO-Revision-Date: 2026-11-21 08:06+0000\n"
 "Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
 "Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/manager/ky/>"
 "\n"
@@ -276,7 +276,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Көрсөтүлгөн объекттер табылган жок."
 
 msgid "stats.contextStats"
-msgstr "Сервердин статистикасы"
+msgstr "Сервер статистикасы"
 
 msgid "stats.context.tooltip.text"
 msgstr "Сервердин башкы барагын көргөн конокторлордун саны."
@@ -316,7 +316,7 @@ msgstr ""
 "киргизсеңиз болот"
 
 msgid "emailTemplate.variable.context.contextName"
-msgstr "Сервердин аталышы"
+msgstr "Сервердин аты"
 
 msgid "emailTemplate.variable.context.contextUrl"
 msgstr "Сервердин башкы барагынын URL дареги"
@@ -535,7 +535,7 @@ msgid "manager.setup.form.section.pathRequired"
 msgstr "Бөлүм үчүн URL жолу талап кылынат"
 
 msgid "manager.sections.identifyType"
-msgstr "Бул бөлүмдө жайгаштырылган элементтерди төмөнкүдөй белгилөө:"
+msgstr "Бул бөлүмдө жайгаштырылган элементтерди төмөнкүдөй белгилөө"
 
 msgid "manager.sections.identifyTypeExamples"
 msgstr "(Мисалы ж.б.)"
