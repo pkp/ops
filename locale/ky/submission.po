@@ -1,7 +1,7 @@
 # Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-18 18:06+0000\n"
+"PO-Revision-Date: 2026-11-21 08:06+0000\n"
 "Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
 "Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/submissions/"
 "ky/>\n"
@@ -243,7 +243,7 @@ msgid "submission.publications"
 msgstr "Препринттер"
 
 msgid "publication.datePublished"
-msgstr "Жайгаштырылган дата"
+msgstr "Жайгаштыруу датасы"
 
 msgid "publication.event.published"
 msgstr "Материал жайгаштырылды."
