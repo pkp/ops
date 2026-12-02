@@ -468,7 +468,7 @@
 			{if $publication->getLocalizedData('dataAvailability')}
 				<section class="item dataAvailability">
 					<h2 class="label">{translate key="submission.dataAvailability"}</h2>
-					{$publication->getLocalizedData('dataAvailability')|strip_unsafe_html}
+					<div class="value">{$publication->getLocalizedData('dataAvailability')|strip_unsafe_html}</div>
 				</section>
 			{/if}
 
@@ -476,7 +476,7 @@
 			{if $publication->getLocalizedData('fundingStatement')}
 				<section class="item fundingStatement">
 					<h2 class="label">{translate key="submission.fundingStatement"}</h2>
-					{$publication->getLocalizedData('fundingStatement')|strip_unsafe_html}
+					<div class="value">{$publication->getLocalizedData('fundingStatement')|strip_unsafe_html}</div>
 				</section>
 			{/if}
 
@@ -542,6 +542,7 @@
 					<h2 class="label">
 						{translate key="submission.license"}
 					</h2>
+					<div class="value">
 					{if $publication->getData('licenseUrl')}
 						{if $ccLicenseBadge}
 							{if $publication->getLocalizedData('copyrightHolder')}
@@ -559,6 +560,7 @@
 						{/if}
 					{/if}
 					{$currentContext->getLocalizedData('licenseTerms')}
+					</div>
 				</div>
 			{/if}
 
