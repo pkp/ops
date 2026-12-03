@@ -10,4 +10,5 @@
 ./lib/pkp/tests
 ./node_modules
 ./lib/ui-library/node_modules
+./lib/ui-library/src/components/BodyTextEditor/csl
 ./phpdoc.dist.xml
