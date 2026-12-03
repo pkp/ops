@@ -11,4 +11,5 @@
 ./node_modules
 ./lib/ui-library/node_modules
 ./lib/ui-library/src/components/BodyTextEditor/csl
+./js/build/citation-locales
 ./phpdoc.dist.xml
