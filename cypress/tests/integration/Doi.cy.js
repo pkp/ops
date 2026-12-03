@@ -311,7 +311,7 @@ describe('DOI tests', function() {
 
 		cy.get('button:contains("Unpost")').should('not.exist');
 
-		cy.get('button:contains("Post")').click();
+		cy.get('#publication button:contains("Post")').click();
 		cy.get('div.pkpWorkflow__publishModal button:contains("Post")').click();
 
 		cy.get('div:contains("This version has been posted and can not be edited.")').should('exist');
@@ -354,7 +354,7 @@ describe('DOI tests', function() {
 		cy.get('button:contains("Create New Version")').click();
 		cy.get('div[data-modal="createVersion"] button:contains("Yes")').click();
 
-		cy.get('button:contains("Post")').click();
+		cy.get('#publication button:contains("Post")').click();
 		cy.get('div.pkpWorkflow__publishModal button:contains("Post")').click();
 		cy.get('div:contains("This version has been posted and can not be edited.")').should('exist');
 
@@ -491,7 +491,7 @@ describe('DOI tests', function() {
 		cy.get('div[data-modal="confirmUnpublish"] button:contains("Unpost")').click();
 		cy.get('button:contains("Post")').should('not.exist');
 
-		cy.get('button:contains("Post")').click();
+		cy.get('#publication button:contains("Post")').click();
 		cy.get('div.pkpWorkflow__publishModal button:contains("Post")').click();
 		cy.get('div:contains("This version has been posted and can not be edited.")').should('exist');
 
