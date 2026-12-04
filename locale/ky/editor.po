@@ -1,0 +1,46 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 18:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/editor/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "grid.action.addGalley"
+msgstr "Жарыялоо файлын кошуу"
+
+msgid "editor.preprint.coverImage"
+msgstr "Мукаба сүрөтү"
+
+msgid "editor.publication.authorPublishRequirements"
+msgstr "Автор төмөнкү жайгаштыруу талаптарын аткарган жок:"
+
+msgid "editor.submissions.assignedTo"
+msgstr "Модераторго дайындалган"
+
+msgid "editor.submission.schedulePublication"
+msgstr "Препринтти жайгаштыруу"
+
+msgid "editor.publicIdentificationExists"
+msgstr ""
+"'{$publicIdentifier}' жалпы идентификатору башка объект (препринт, жарыялоо "
+"файлы же файл) үчүн мурунтан бар. Сервериңиздин ичинде уникалдуу "
+"идентификаторлорду тандаңыз."
+
+msgid "editor.submission.proof.manageProofFilesDescription"
+msgstr ""
+"Материалдын каалаган этабына мурунтан жүктөлгөн бардык файлдарды төмөндөгү "
+"Кошуу кутучасын белгилеп, Издөө баскычын басуу менен Корректура тизмесине "
+"кошсо болот: бардык жеткиликтүү файлдар тизмеленет жана кошуу үчүн тандалышы "
+"мүмкүн."
+
+msgid "editor.publicIdentificationExistsForTheSameType"
+msgstr ""
+"'{$publicIdentifier}' жалпы идентификатору ошол эле түрдөгү башка объект "
+"үчүн мурунтан бар. Сервериңиздеги бирдей түрдөгү объекттер үчүн уникалдуу "
+"идентификаторлорду тандаңыз."

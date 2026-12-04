@@ -1,0 +1,276 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-21 08:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/submissions/"
+"ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.submit.userGroup"
+msgstr "Материалды төмөнкү ролумда жөнөтөм..."
+
+msgid "submission.upload.selectComponent"
+msgstr "Препринттин компонентин тандоо"
+
+msgid "submission.title"
+msgstr "Препринттин аталышы"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Жаңы материал"
+
+msgid "submission.abstract.wordCount.description"
+msgstr "Аннотация {$wordCount} сөздөн ашпашы керек."
+
+msgid "submission.submit.noContext"
+msgstr "Бул материалдын сервери табылган жок."
+
+msgid "submission.galleyFiles"
+msgstr "Жарыялоо файлдары"
+
+msgid "submission.submit.submissionChecklist"
+msgstr "Материалды текшерүү тизмеси"
+
+msgid "submission.metadataDescription"
+msgstr ""
+"Бул спецификациялар мазмунду сүрөттөө үчүн колдонулган эл аралык стандарт "
+"болгон Dublin Core метаберилиштер топтомуна негизделген."
+
+msgid "galley.editPublishedDisabled"
+msgstr ""
+"Бул версиянын жарыялоо файлдарын түзөтүүгө болбойт, анткени ал мурунтан "
+"жайгаштырылган."
+
+msgid "publication.invalidSection"
+msgstr "Бул версиянын бөлүмү табылган жок."
+
+msgid "publication.issue.success"
+msgstr "Препринттин жазуусунун маалыматтары жаңыртылды."
+
+msgid "publication.datePublished.description"
+msgstr ""
+"Жайгаштыруу датасы препринт жайгаштырылганда автоматтык түрдө коюлат. Датаны "
+"артка жылдыруу керек болбосо, жайгаштыруу датасын киргизбеңиз."
+
+msgid "publication.relation"
+msgstr "Байланыштар"
+
+msgid "publication.relation.description"
+msgstr ""
+"Бул препринт башка жерде жарыяланганбы же жарыялоо үчүн жөнөтүлгөнбү, "
+"көрсөтүңүз."
+
+msgid "publication.relation.published"
+msgstr "Бул препринт башка жерде жарыяланган."
+
+msgid "publication.relation.vorDoi"
+msgstr "Жарыяланган препринттин DOI'и"
+
+msgid "publication.publish.relationStatus.none"
+msgstr "Бул препринт башка жерде жарыяланган эмес."
+
+msgid "publication.publish.relationStatus.published.noDoi"
+msgstr "Бул препринт жарыяланган, бирок DOI азырынча жок."
+
+msgid "publication.publish.relationStatus.published"
+msgstr "Бул препринт <a href='{$vorDoi}' target='_blank'>жарыяланган</a>."
+
+msgid "publication.publish.confirmation"
+msgstr "Бардык талаптар аткарылды. Муну жайгаштырууну каалайсызбы?"
+
+msgid "author.submit.authorsCanNotPublish"
+msgstr ""
+"Өз препринтиңизди жайгаштыра албайсыз. Аны модератор бекитип, жайгаштырышы "
+"керек."
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr "Бул жайгаштырылганда автордук укук жылы автоматтык түрдө коюлат."
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Автордук укук жылы жайгаштыруу датасынын негизинде автоматтык түрдө коюлат."
+
+msgid "publication.editDisabled"
+msgstr "Бул версия жайгаштырылган жана аны түзөтүүгө болбойт."
+
+msgid "publication.event.scheduled"
+msgstr "Материалды жайгаштыруу пландалды."
+
+msgid "publication.event.unpublished"
+msgstr "Материал жайгаштыруудан алынды."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Бул версия жайгаштыруудан алынды жана мындан ары жалпыга жеткиликсиз."
+
+msgid "publication.required.declined"
+msgstr "Четке кагылган материалды жайгаштырууга болбойт."
+
+msgid "publication.required.reviewStage"
+msgstr "Материал жайгаштырылганга чейин өндүрүш этабында болушу керек."
+
+msgid "submission.license.description"
+msgstr ""
+"Бул жайгаштырылганда лицензия автоматтык түрдө <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> болуп коюлат."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Бул жайгаштырылганда автордук укук автоматтык түрдө {$copyright} тарапка "
+"ыйгарылат."
+
+msgid "submission.copyrightOther.description"
+msgstr "Жайгаштырылган материалдардын автордук укугун төмөнкү тарапка ыйгаруу."
+
+msgid "publication.unschedule.confirm"
+msgstr "Муну жайгаштыруу пландан алып салууну каалайсызбы?"
+
+msgid "submission.queries.production"
+msgstr "Талкуулар"
+
+msgid "doi.submission.incorrectContext"
+msgstr ""
+"Төмөнкү материал үчүн DOI түзүү мүмкүн болгон жок: {$pubObjectTitle}. Ал "
+"учурдагы сервердин контекстинде жок."
+
+msgid "galley.cantEditPublished"
+msgstr "Бул жарыялоо файлы мурунтан жарыялангандыктан, аны түзөтүүгө болбойт."
+
+msgid "submission.licenseSection.description"
+msgstr "Препринтиңиз жайгаштырылганда ага колдонула турган лицензияны тандаңыз."
+
+msgid "submission.licenseUrl.missing"
+msgstr "Лицензия тандалган жок."
+
+msgid "submission.submit.complete.canPost"
+msgstr ""
+"Препринтиңизди жөнөткөнүңүз үчүн рахмат. Эми <a href=\"{$workflowUrl}\""
+">препринтиңизди</a> жалпыга ачык жайгаштыра аласыз."
+
+msgid "submission.submit.complete.canNotPost"
+msgstr ""
+"Препринтиңизди жөнөткөнүңүз үчүн рахмат. Серверге материалыңыз тууралуу "
+"кабарланды жана сизге ырастоо каты жөнөтүлдү. Модератор материалыңызды карап "
+"чыккандан кийин препринтиңизди жайгаштырат же сиз менен байланышат."
+
+msgid "submission.wizard.confirmSubmit"
+msgstr ""
+"<strong>{$title}</strong> материалын <strong>{$context}</strong> серверине "
+"жөнөтүүнү каалайсызбы? Жөнөткөндөн кийин модератор препринтти онлайн "
+"жайгаштыруудан мурун карап чыгат."
+
+msgid "submission.wizard.confirmSubmit.canPublish"
+msgstr ""
+"<strong>{$title}</strong> материалын <strong>{$context}</strong> серверине "
+"жөнөтүүнү каалайсызбы? Жөнөткөндөн кийин материалыңызды карап чыгып, аны "
+"онлайн жайгаштыра аласыз."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr ""
+"{$contextName} {$section} бөлүмүнө материал кабыл албайт. Материалыңызды "
+"калыбына келтирүү үчүн жардам керек болсо, <a href=\"mailto:{$email}\""
+">{$name}</a> менен байланышыңыз."
+
+msgid "submission.forTheEditors"
+msgstr "Окурмандар үчүн"
+
+msgid "submission.wizard.commentsForTheEditor.description"
+msgstr ""
+"Препринтиңизди жайгаштыруудан мурун модераторлорубуз билиши керек деп "
+"эсептеген маалыматты кошуңуз."
+
+msgid "submission.copyright.description"
+msgstr ""
+"Бул препринт серверине жөнөтүлгөн материалдардын автордук укук шарттарын "
+"окуп, түшүнүп алыңыз."
+
+msgid "submission.upload.fileContents"
+msgstr "Препринттин компоненти"
+
+msgid "submission.complete"
+msgstr "Бекитилди"
+
+msgid "submission.submit.contributorRole"
+msgstr "Катышуучунун ролу"
+
+msgid "submission.sectionOptions"
+msgstr "Бөлүмдүн параметрлери"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} элемент"
+
+msgid "catalog.category.heading"
+msgstr "Бардык элементтер"
+
+msgid "galley.publicationNotFound"
+msgstr "Бул жарыялоо файлынын версиясы табылган жок."
+
+msgid "publication.inactiveSection"
+msgstr "{$section} (Активдүү эмес)"
+
+msgid "preprint.entry"
+msgstr "Препринттин жазуусу"
+
+msgid "publication.relation.label"
+msgstr "Байланыштын абалы"
+
+msgid "publication.relation.none"
+msgstr "Бул препринт башка жерде жарыяланган эмес."
+
+msgid "publication.publish.relationStatus"
+msgstr "Байланышкан басылма"
+
+msgid "publication.publish.relationStatus.submitted"
+msgstr "Бул препринт журналга же башка илимий басылмага жөнөтүлгөн."
+
+msgid "publication.status.published"
+msgstr "Жайгаштырылган"
+
+msgid "submission.status.scheduled"
+msgstr "Пландалган"
+
+msgid "publication.status.unscheduled"
+msgstr "Жайгаштырылбаган"
+
+msgid "submission.publication"
+msgstr "Препринт"
+
+msgid "submission.publications"
+msgstr "Препринттер"
+
+msgid "publication.datePublished"
+msgstr "Жайгаштыруу датасы"
+
+msgid "publication.event.published"
+msgstr "Материал жайгаштырылды."
+
+msgid "publication.event.versionPublished"
+msgstr "Жаңы версия жайгаштырылды."
+
+msgid "publication.event.versionScheduled"
+msgstr "Жаңы версияны жайгаштыруу пландалды."
+
+msgid "publication.invalidSubmission"
+msgstr "Бул препринттин материалы табылган жок."
+
+msgid "publication.publish"
+msgstr "Жайгаштыруу"
+
+msgid "publication.publish.requirements"
+msgstr "Муну жайгаштыруудан мурун төмөнкү талаптар аткарылышы керек."
+
+msgid "publication.unpublish"
+msgstr "Жайгаштыруудан алуу"
+
+msgid "publication.unpublish.confirm"
+msgstr "Муну жайгаштырбоону каалайсызбы?"
+
+msgid "publication.version.details"
+msgstr "{$version} версиясынын маалыматтары"
+
+msgid "submission.layout.viewGalley"
+msgstr "Жарыялоо файлын көрүү"
