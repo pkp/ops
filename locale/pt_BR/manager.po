@@ -1,11 +1,11 @@
-# Diego José Macêdo <diegojmacedo@gmail.com>, 2021, 2022, 2023, 2025.
+# Diego José Macêdo <diegojmacedo@gmail.com>, 2021, 2022, 2023, 2025, 2026.
 # Alex Mendonça <alex.mendonca@scielo.org>, 2023.
 # cicilia conceiçao de maria <ccmaria@uem.br>, 2025.
 # Carolina Miki Tanigushi <carolina.tanigushi@scielo.org>, 2025.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-04-01 19:50+0000\n"
-"Last-Translator: Carolina Miki Tanigushi <carolina.tanigushi@scielo.org>\n"
+"PO-Revision-Date: 2026-11-05 22:06+0000\n"
+"Last-Translator: Diego José Macêdo <diegojmacedo@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://translate.pkp.sfu.ca/projects/ops/"
 "manager/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -945,3 +945,9 @@ msgid "manager.setup.contextSummary.description"
 msgstr ""
 "Ofereça uma breve descrição do servidor para fornecer informações sobre seu "
 "conteúdo e propósito."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr ""
+"Se desejar, um expediente pode ser gerado automaticamente com base nas "
+"inscrições dos usuários, incluindo datas de início e término. Consulte "
+"também Configurações > Servidor >Expediente."

@@ -1,0 +1,887 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-21 08:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/ops/manager/ky/>"
+"\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "manager.distribution.copyrightYearBasis.submission"
+msgstr "Препринттин жайгаштырылган датасын колдонуу"
+
+msgid "manager.distribution.publishingMode"
+msgstr "Жайгаштыруу режими"
+
+msgid "manager.distribution.publishingMode.none"
+msgstr "OPS сервердин мазмунун онлайн жайгаштыруу үчүн колдонулбайт."
+
+msgid "manager.distribution.publishingMode.openAccess"
+msgstr "Сервер өз мазмунуна ачык жеткиликтүүлүктү камсыз кылат."
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Өндүрүш этабына жеткенде"
+
+msgid "doi.manager.settings.doiVersioning.yes"
+msgstr "Ооба, препринттин ар бир версиясына уникалдуу DOI ыйгаруу."
+
+msgid "manager.language.ui"
+msgstr "Интерфейс"
+
+msgid "manager.language.submissions"
+msgstr "Материалдар"
+
+msgid "manager.language.forms"
+msgstr "Формалар"
+
+msgid "manager.people.allUsers"
+msgstr "Бардык катталган колдонуучулар"
+
+msgid "manager.sections.abstractsNotRequired"
+msgstr "Аннотация талап кылбоо"
+
+msgid "manager.sections.create"
+msgstr "Бөлүм түзүү"
+
+msgid "manager.sections.confirmDeactivateSection.error"
+msgstr ""
+"Жок дегенде бир бөлүм активдүү болушу керек. Бул серверге бардык материал "
+"жөнөтүүнү өчүрүү үчүн иш агымынын жөндөөлөрүнө өтүңүз."
+
+msgid "manager.sections.form.abbrevRequired"
+msgstr "Бөлүм үчүн кыскартылган аталыш талап кылынат"
+
+msgid "manager.sections.policy"
+msgstr "Бөлүмдүн саясаты"
+
+msgid "manager.sections.wordCount"
+msgstr "Сөздөрдүн саны"
+
+msgid "manager.setup"
+msgstr "Сервердин жөндөөлөрү"
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Киришүү"
+
+msgid "manager.setup.disableUserRegistration"
+msgstr "Бардык колдонуучу каттоолорун сервер менеджери каттайт."
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Кайтаруу дареги"
+
+msgid "manager.setup.emailSignature"
+msgstr "Кол тамга"
+
+msgid "manager.setup.emailSignature.description"
+msgstr ""
+"Препринт серверинин атынан автоматтык түрдө жөнөтүлгөн каттарга төмөнкү кол "
+"тамга кошулат."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Жарыяларды иштетүү"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Башкы баракта көрсөтүү"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Башкы баракта канча жарыя көрсөтүлөт. Эч бирин көрсөтпөө үчүн бош калтырыңыз."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Конокторлор серверде колдонуучу катары катталышы мүмкүн."
+
+msgid "manager.setup.information"
+msgstr "Маалымат"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Авторлор үчүн"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Китепканачылар үчүн"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Окурмандар үчүн"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Бир барактагы элементтер"
+
+msgid "manager.setup.serverAbbreviation"
+msgstr "Сервердин кыскартмасы"
+
+msgid "manager.setup.contextSummary"
+msgstr "Сервердин кыскача сыпаттамасы"
+
+msgid "manager.setup.contextSummary.description"
+msgstr ""
+"Мазмуну жана максаты тууралуу түшүнүк берүү үчүн серверилиздин кыскача "
+"сыпаттамасын бериңиз."
+
+msgid "manager.setup.contextAbout"
+msgstr "Сервер жөнүндө"
+
+msgid "manager.setup.contextInitials"
+msgstr "Сервердин кыскартылган аталышы"
+
+msgid "manager.setup.serverThumbnail"
+msgstr "Сервердин эскизи"
+
+msgid "manager.setup.serverThumbnail.description"
+msgstr ""
+"Серверлердин тизмелеринде колдонула турган сервердин кичине логотиби же "
+"сүрөтү."
+
+msgid "manager.setup.contextTitle"
+msgstr "Сервердин аталышы"
+
+msgid "manager.setup.lists"
+msgstr "Тизмелер"
+
+msgid "manager.setup.numPageLinks"
+msgstr "Барак шилтемелери"
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Тизмедеги кийинки барактарга көрсөтүлө турган шилтемелердин санын чектеңиз."
+
+msgid "manager.setup.restrictPreprintAccess"
+msgstr ""
+"Ачык жеткиликтүү мазмунду көрүү үчүн колдонуучулар катталып, системага "
+"кириши керек."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr ""
+"Сервердин сайтын көрүү үчүн колдонуучулар катталып, системага кириши керек."
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Издөө индекстөөсү"
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Сайтка жеткиликтүүлүк"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Препринттин мазмунун көрүү"
+
+msgid "manager.setup.sponsoringOrganization"
+msgstr "Демөөрчү уюм"
+
+msgid "manager.setup.enableOai"
+msgstr "OAI'ды иштетүү"
+
+msgid "manager.setup.enableOai.description"
+msgstr ""
+"<a href=\"https://www.openarchives.org/\">Open Archives Initiative</a> "
+"аркылуу үчүнчү тараптын индекстөө кызматтарына метаберилиштерди берүү."
+
+msgid "manager.setup.userRegistration"
+msgstr "Колдонуучуларды каттоо"
+
+msgid "manager.statistics.statistics"
+msgstr "Сервердин статистикасы"
+
+msgid "manager.statistics.statistics.preprintViews"
+msgstr "Препринттерди көрүүлөрдүн саны (авторлор үчүн гана)"
+
+msgid "manager.statistics.statistics.count.decline"
+msgstr "Четке кагуу"
+
+msgid "manager.statistics.statistics.count.revise"
+msgstr "Кайра жөнөтүү"
+
+msgid "manager.statistics.statistics.numSubmissions"
+msgstr "Материалдардын жалпы саны"
+
+msgid "manager.statistics.statistics.registeredReaders"
+msgstr "Катталган окурмандар"
+
+msgid "manager.statistics.reports.defaultReport.preprintDownloads"
+msgstr "Препринт файлдарын жүктөп алуу"
+
+msgid "grid.category.path"
+msgstr "Жол"
+
+msgid "manager.publication.library"
+msgstr "Препринт серверинин китепканасы"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Препринттин уруксаттарын баштапкы абалга келтирүү"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr ""
+"Бардык препринттер үчүн уруксаттар маалыматын баштапкы абалга келтирүүнү "
+"каалайсызбы? Бул аракетти артка кайтарууга болбойт."
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Препринттин уруксаттары ийгиликтүү баштапкы абалга келтирилди."
+
+msgid "grid.genres.title.short"
+msgstr "Компоненттер"
+
+msgid "grid.genres.title"
+msgstr "Препринттин компоненттери"
+
+msgid "plugins.importexport.common.settings"
+msgstr "Жөндөөлөр"
+
+msgid "plugins.importexport.common.export.preprints"
+msgstr "Препринттер"
+
+msgid "plugins.importexport.common.error.pluginNotConfigured"
+msgstr "Плагин толук жөндөлгөн эмес."
+
+msgid "plugins.importexport.common.settings.form.password"
+msgstr "Сырсөз"
+
+msgid "plugins.importexport.common.settings.form.password.description"
+msgstr "Сырсөз шифрленбеген жөнөкөй текст катары сакталарын эске алыңыз."
+
+msgid "plugins.importexport.common.status.any"
+msgstr "Каалаган абал"
+
+msgid "plugins.importexport.common.status.notDeposited"
+msgstr "Депозитке коюлган эмес"
+
+msgid "plugins.importexport.common.status.markedRegistered"
+msgstr "Катталган деп белгиленген"
+
+msgid "plugins.importexport.common.status.registered"
+msgstr "Катталган"
+
+msgid "plugins.importexport.common.action"
+msgstr "Аракет"
+
+msgid "plugins.importexport.common.action.markRegistered"
+msgstr "Катталган деп белгилөө"
+
+msgid "plugins.importexport.common.action.register"
+msgstr "Каттоо"
+
+msgid "plugins.importexport.common.error.noObjectsSelected"
+msgstr "Эч бир объект тандалган жок."
+
+msgid "plugins.importexport.common.invalidXML"
+msgstr "Жараксыз XML:"
+
+msgid "plugins.importexport.common.export.error.outputFileNotWritable"
+msgstr "{$param} чыгыш файлына жазууга болбойт."
+
+msgid "plugins.importexport.common.register.success"
+msgstr "Каттоо ийгиликтүү!"
+
+msgid "plugins.importexport.common.error.unknownObjects"
+msgstr "Көрсөтүлгөн объекттер табылган жок."
+
+msgid "stats.contextStats"
+msgstr "Сервер статистикасы"
+
+msgid "stats.context.tooltip.text"
+msgstr "Сервердин башкы барагын көргөн конокторлордун саны."
+
+msgid "stats.context.tooltip.label"
+msgstr "Сервердин статистикасы жөнүндө"
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Серверди жүктөп алуу"
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Препринттерди жүктөп алуу"
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr ""
+"Ар бир препринт үчүн аннотацияны көрүүлөрдүн жана файлдарды жүктөп "
+"алуулардын саны."
+
+msgid "stats.publicationStats"
+msgstr "Препринттердин статистикасы"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Даталар боюнча аннотацияны көрүүлөрдүн жалпы саны"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Даталар боюнча файлдарды көрүүлөрдүн жалпы саны"
+
+msgid "stats.publications.abstracts"
+msgstr "Аннотациялар"
+
+msgid ""
+"manager.setup.notifications.copySubmissionAckPrimaryContact.disabled."
+"description"
+msgstr ""
+"Бул препринт сервери үчүн негизги байланыш аныкталган эмес. Негизги "
+"байланышты <a href=\"{$url}\">препринт серверинин жөндөөлөрүнөн</a> "
+"киргизсеңиз болот"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Сервердин аты"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "Сервердин башкы барагынын URL дареги"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "Автоматтык каттар үчүн сервердин электрондук кол тамгасы"
+
+msgid "emailTemplate.variable.context.principalContactSignature"
+msgstr "Автоматтык каттар үчүн сервердин электрондук кол тамгасы"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Сервердин почта дареги"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Төлөмдүн түрүнүн аталышы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Төлөмдүн суммасы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Төлөм суммасынын валютасы, мисалы USD"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Препринттердин статистикасы барагына шилтеме"
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Электрондук почтаны ырастоо (серверге катталуу)"
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI'лер"
+
+msgid "doi.description"
+msgstr ""
+"Бул плагин OPSте препринттерге жана жарыялоо файлдарына санариптик объект "
+"идентификаторлорун ыйгарууга мүмкүндүк берет."
+
+msgid "doi.manager.submissionDois"
+msgstr "Препринттердин DOI'лери"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "doi.manager.settings.description"
+msgstr "OPSте DOI'лерди башкаруу жана колдонуу үчүн DOI плагинин жөндөңүз:"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Препринттин жарыялоо файлдары, мисалы жарыяланган PDF"
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Препринттин жарыялоо файлдары"
+
+msgid "doi.manager.settings.publicationDoiAutoAssign"
+msgstr "Автоматтык ыйгаруу"
+
+msgid "doi.manager.settings.doiPrefix"
+msgstr "DOI префикси"
+
+msgid "doi.manager.settings.doiPrefixPattern"
+msgstr "DOI префикси милдеттүү жана 10.xxxx түрүндө болушу керек."
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "препринттер үчүн"
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Жарыялоо файлдары үчүн DOI суффикс үлгүсүн киргизиңиз."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI'лерди кайра ыйгаруу"
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Бардык бар DOI'лерди өчүрүүнү каалайсызбы?"
+
+msgid "doi.manager.settings.doiAssignServerWide"
+msgstr "DOI'лерди ыйгаруу"
+
+msgid "doi.manager.settings.doiAssignServerWide.confirm"
+msgstr ""
+"DOI ыйгарылбаган бардык жарыяланган объекттерге DOI ыйгарууну каалайсызбы?"
+
+msgid "doi.manager.settings.registrationAgency.none"
+msgstr "Жок"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Ыйгаруу"
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "препринт"
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "жарыялоо файлы"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Ыңгайлаштырылган суффикс жок болгондуктан, DOI ыйгарууга болбойт."
+
+msgid "doi.editor.assigned"
+msgstr "DOI бул {$pubObjectType} үчүн ыйгарылды."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Тазалоо"
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr ""
+"{$pubId} DOI'и ыйгарылды. DOI'ди түзөтүү үчүн <a href=\"{$doiManagementLink}"
+"\">DOI башкаруу барагына</a> өтүңүз."
+
+msgid "doi.editor.assignDoi.toBeAssigned"
+msgstr "{$pubId} DOI'и жарыялоодо ыйгарылат."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI {$doiPrefix} менен башталышы керек."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Бул басылмага DOI ыйгарылган эмес."
+
+msgid "doi.editor.preview.galleys"
+msgstr "Жарыялоо файлы: {$galleyLabel}"
+
+msgid "api.galley.403.publicationDidNotMatch"
+msgstr "Сиз сураган жарыялоо файлы бул басылмага тиешелүү эмес."
+
+msgid "api.galley.403.canEditPublishedDoi"
+msgstr ""
+"Басылма/жарыялоо файлы жарыялангандан кийин DOI'лерди гана түзөтүүгө болот"
+
+msgid "api.issue.400.invalidDoi"
+msgstr "Жөнөтүлгөн DOI жараксыз"
+
+msgid "api.issue.403.canEditPublishedDoi"
+msgstr "Басылма жарыялангандан кийин DOI'лерди гана түзөтүүгө болот"
+
+msgid "manager.institutions.noContext"
+msgstr "Бул мекеменин басмасы табылган жок."
+
+msgid "manager.manageEmails.description"
+msgstr "Бул препринт серверинен жөнөтүлүүчү каттардагы билдирүүлөрдү түзөтүү."
+
+msgid "mailable.postedAck.name"
+msgstr "Жайгаштыруу тууралуу ырастоо"
+
+msgid "mailable.postedAck.description"
+msgstr ""
+"Бул кат препринт серверде онлайн жайгаштырылганда авторго автоматтык түрдө "
+"жөнөтүлөт."
+
+msgid "manager.preprintPosted"
+msgstr "Препринт жайгаштырылды"
+
+msgid "manager.preprintPosted.description"
+msgstr ""
+"Жаңы препринт жайгаштырылганда жөнөтүлө турган электрондук билдирүүлөрдү "
+"жөндөңүз."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Жаңы версия түзүлдү"
+
+msgid "mailable.submissionAck.name"
+msgstr "Материалды алгандыгын ырастоо (модерация күтүлүүдө)"
+
+msgid "mailable.submissionAckCanPost.name"
+msgstr "Материалды алгандыгын ырастоо (модерация талап кылынбайт)"
+
+msgid "mailable.postedNewVersionAck.name"
+msgstr "Жаңы версия жайгаштырылды"
+
+msgid "mailable.postedNewVersionAck.description"
+msgstr "Бул кат препринттин жаңы версиясы жайгаштырылганда авторго жөнөтүлөт."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.name"
+msgstr "Материал четке кагылды"
+
+msgid "manager.distribution.access"
+msgstr "Жеткиликтүүлүк"
+
+msgid "manager.distribution.copyrightYearBasis.description"
+msgstr ""
+"Препринт үчүн демейки автордук укук датасы кантип тандалаарын тандаңыз. Бул "
+"демейки маанини ар бир учурда өзүнчө өзгөртсө болот."
+
+msgid "doi.manager.settings.doiSuffixLegacy"
+msgstr ""
+"Демейки үлгүлөрдү колдонуу.<br />Препринттер үчүн %j.%a<br />Жарыялоо "
+"файлдары үчүн %j.%a.g%g."
+
+msgid "doi.manager.settings.doiVersioning.description"
+msgstr ""
+"Басылманын ар бир версиясына жаңы DOI ыйгарылсынбы? Препринт версияларына "
+"DOI туура ыйгарылышы үчүн көпчүлүк препринт серверлери демейки параметрди "
+"(ооба) колдонушат."
+
+msgid "doi.manager.settings.doiVersioning.no"
+msgstr "Жок, препринттин бардык версияларынын DOI'и бирдей болушу керек."
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Бул бул тил үчүн сервердин тилге тиешелүү бардык жөндөөлөрүн алмаштырат"
+
+msgid "manager.people.confirmRemove"
+msgstr ""
+"Бул колдонуучуну бул серверден чыгарасызбы? Бул аракет колдонуучуну ушул "
+"сервердеги бардык ролдордон чыгарат."
+
+msgid "manager.sections.confirmDelete"
+msgstr "Бул бөлүмдү биротоло өчүрүүнү каалайсызбы?"
+
+msgid "manager.sections.alertDelete"
+msgstr ""
+"Бул бөлүмдү өчүрүүдөн мурун анда жайгаштырылган препринттерди башка бөлүмгө "
+"көчүрүшүңүз керек."
+
+msgid "manager.sections.editorRestriction"
+msgstr "Материалдарды менеджерлер жана модераторлор гана жөнөтө алышат."
+
+msgid "manager.setup.form.section.pathRequired"
+msgstr "Бөлүм үчүн URL жолу талап кылынат"
+
+msgid "manager.sections.identifyType"
+msgstr "Бул бөлүмдө жайгаштырылган элементтерди төмөнкүдөй белгилөө"
+
+msgid "manager.sections.identifyTypeExamples"
+msgstr "(Мисалы ж.б.)"
+
+msgid "manager.sections.submissionIndexing"
+msgstr "Сервердин индексине кошулбайт"
+
+msgid "manager.sections.wordCountInstructions"
+msgstr "Бул бөлүм үчүн аннотациянын сөз санын чектөө (чектөөсүз болсо 0)"
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Бул сервер үчүн төлөмдөр иштетилет. Төлөм жүргүзүү үчүн колдонуучулар "
+"системага кириши керек экенин эске алыңыз."
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Сервердин стилдер таблицасы"
+
+msgid "manager.setup.announcements"
+msgstr "Жарыялар"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr "Жарыялар барагында көрүнүшүн каалаган маалыматты киргизиңиз."
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Жеткирилбеген бардык каттар бул дарекке ката билдирүүсүн жөнөтөт."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr ""
+"Жеткирилбеген каттарды кайтаруу дарегине жөнөтүү үчүн сайттын администратору "
+"сайттын конфигурация файлында <code>allow_envelope_sender</code> параметрин "
+"иштетиши керек. OPS документациясында көрсөтүлгөндөй, серверди жөндөө талап "
+"кылынышы мүмкүн."
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr ""
+"Окурмандарга сервердин жаңылыктары жана иш-чаралары тууралуу маалымат берүү "
+"үчүн жарыялар жарыяланышы мүмкүн. Жарыяланган жарыялар Жарыялар барагында "
+"көрүнөт."
+
+msgid "manager.setup.enableDois.description"
+msgstr ""
+"Бул серверде жарыяланган иштерге санариптик объект идентификаторлорун (DOI) "
+"ыйгарууга уруксат берүү."
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr ""
+"Бул серверде жарыяланган иштердин кайсы түрлөрүнө DOI ыйгарылышы керек "
+"экенин тандаңыз. Көпчүлүк препринт серверлери DOI'ди препринттерге ыйгарат, "
+"бирок аларды препринттердин жарыялоо файлдарына да ыйгарсаңыз болот."
+
+msgid "manager.setup.identity"
+msgstr "Препринт серверинин идентификациясы"
+
+msgid "manager.setup.information.description"
+msgstr ""
+"Китепканачылар, келечектеги авторлор жана окурмандар үчүн сервердин кыскача "
+"сыпаттамалары. Алар Маалымат блогу кошулганда сайттын каптал панелинде "
+"көрсөтүлөт."
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Тизмеде кийинки элементтерди башка баракта көрсөтүүдөн мурун көрсөтүлө "
+"турган элементтердин (мисалы, материалдар, колдонуучулар же редакциялык "
+"дайындоолор) санын чектеңиз."
+
+msgid "manager.setup.contextAbout.description"
+msgstr ""
+"Окурмандарды же авторлорду кызыктырышы мүмкүн болгон сервериңиз тууралуу "
+"маалыматты кошуңуз. Буга ачык жеткиликтүүлүк саясатыңыз, сервердин максаты "
+"жана тематикасы, модерация жана текшерүү саясаттары, автордук укук жөнүндө "
+"эскертүү, демөөрчүлүк тууралуу маалымат, сервердин тарыхы жана купуялуулук "
+"саясаты кириши мүмкүн."
+
+msgid "manager.setup.selectCountry"
+msgstr ""
+"Бул сервер жайгашкан өлкөнү же сервердин же басмакананын почта дареги "
+"жайгашкан өлкөнү тандаңыз."
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Google сыяктуу издөө системаларына сайтыңызды табууга жана көрсөтүүгө жардам "
+"бериңиз. <a href=\"{$sitemapUrl}\" target=\"_blank\">Сайттын картасын</a> "
+"жөнөтүү сунушталат."
+
+msgid "manager.setup.searchDescription.description"
+msgstr ""
+"Издөө системалары серверди издөө натыйжаларында көрсөткөндө чагылдыра ала "
+"турган сервердин кыскача сыпаттамасын (50-300 символ) бериңиз."
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr ""
+"Колдонуучуларга серверге жаңы препринттерди жөнөтүүгө жол бербөө. Материал "
+"кабыл алууну сервердин айрым бөлүмдөрү үчүн <a href=\"{$url}\">сервердин "
+"бөлүмдөрү</a> жөндөөлөр барагынан өчүрсө болот."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr ""
+"Бул сервер учурда материалдарды кабыл албайт. Материал кабыл алууга уруксат "
+"берүү үчүн иш агымынын жөндөөлөрүнө өтүңүз."
+
+msgid "manager.statistics.statistics.count.accept"
+msgstr "Кабыл алуу"
+
+msgid "manager.statistics.statistics.daysToPublication"
+msgstr "Препринт жайгаштырылганга чейинки күндөр"
+
+msgid "manager.statistics.statistics.itemsPublished"
+msgstr "Жайгаштырылган элементтер"
+
+msgid "manager.statistics.statistics.makePublic"
+msgstr ""
+"\"Сервер жөнүндө\" бөлүмүндө окурмандарга жеткиликтүү кылына турган "
+"элементтерди белгилеңиз."
+
+msgid "manager.statistics.statistics.note"
+msgstr ""
+"Эскертүү: Рецензияланган материалдардын пайыздары 100% түзбөшү мүмкүн, "
+"анткени кайра жөнөтүлгөн элементтер кабыл алынат, четке кагылат же дагы эле "
+"каралууда."
+
+msgid "manager.statistics.reports.defaultReport.preprintAbstract"
+msgstr "Препринт аннотациясынын барагын көрүү"
+
+msgid "manager.statistics.reports.defaultReport.serverIndexPageViews"
+msgstr "Сервердин башкы барагын көрүү"
+
+msgid "manager.setup.resetPermissions.description"
+msgstr ""
+"Ар бир жайгаштырылган препринт үчүн автордук укук жөнүндө билдирүүнү жана "
+"лицензия маалыматын алып салып, аларды сервердин учурдагы демейки "
+"жөндөөлөрүнө кайтаруу. Бул препринттерге тиркелген мурунку бардык автордук "
+"укук жана лицензия маалыматын биротоло өчүрөт. Айрым учурларда башка "
+"лицензия менен жайгаштырылган эмгекти кайра лицензиялоого мыйзамдуу укугуңуз "
+"болбошу мүмкүн. Бул куралды этияттык менен колдонуңуз жана сервериңизде "
+"жайгаштырылган препринттерге кандай укуктарыңыз бар экенин билбесеңиз, "
+"юридикалык кеңеш алыңыз."
+
+msgid "plugins.importexport.common.settings.DOIPluginSettings"
+msgstr "DOI плагининин жөндөөлөрү"
+
+msgid "plugins.importexport.common.missingRequirements"
+msgstr "Плагиндин талаптары аткарылган жок"
+
+msgid "plugins.importexport.common.error.DOIsNotAvailable"
+msgstr ""
+"Бул плагинди колдонуу үчүн \"Жалпы идентификатор\" плагиндер категориясына "
+"өтүп, DOI плагинин иштетип, жөндөңүз жана ошол жерде жарактуу DOI префиксин "
+"көрсөтүңүз."
+
+msgid "plugins.importexport.common.action.export"
+msgstr "Экспорттоо"
+
+msgid "plugins.importexport.common.validation"
+msgstr "Экспорттоо жана каттоо алдында XML'ди текшерүү."
+
+msgid "plugins.importexport.common.error.validation"
+msgstr "Тандалган объекттерди өзгөртүү мүмкүн болгон жок."
+
+msgid "plugins.importexport.common.register.error.mdsError"
+msgstr "Каттоо ийгиликсиз болду! DOI каттоо сервери ката кайтарды: '{$param}'."
+
+msgid "plugins.importexport.common.senderTask.warning.noDOIprefix"
+msgstr "{$path} жолу бар сервер үчүн DOI префикси жок."
+
+msgid "stats.context.downloadReport.description"
+msgstr ""
+"Төмөнкү параметрлерге дал келген бул сервердин колдонуу статистикасы менен "
+"CSV/Excel таблицасын жүктөп алуу."
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Сервердин башкы барагын көрүүлөрдүн саны."
+
+msgid "stats.publications.downloadReport.description"
+msgstr ""
+"Төмөнкү параметрлерге дал келген препринттердин колдонуу статистикасы менен "
+"CSV/Excel таблицасын жүктөп алуу."
+
+msgid "stats.publications.details"
+msgstr "Препринттин деталдары"
+
+msgid "stats.publications.none"
+msgstr ""
+"Бул параметрлерге дал келген колдонуу статистикасы бар препринттер табылган "
+"жок."
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$total} препринттин {$count}"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr ""
+"Материалды алгандыгын ырастаган каттын көчүрмөсүн бул препринт серверинин "
+"негизги байланышына жөнөтүү."
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Сервердин негизги байланышынын аты"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "Сервердин негизги байланышынын электрондук почта дареги"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Бир нече сервер жайгашканда веб-сайттын аталышы"
+
+msgid "mailable.decision.accept.notifyAuthor.description"
+msgstr "Бул кат авторго анын препринти жайгаштырууга кабыл алынганын билдирет."
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr ""
+"Бул кат модераторлорго жана сервер менеджерлерине системанын абалы тууралуу "
+"жалпы маалымат берүү үчүн ар айда автоматтык түрдө жөнөтүлөт."
+
+msgid "mailable.validateEmailContext.description"
+msgstr ""
+"Бул кат жөндөөлөр электрондук почта дарегин ырастоону талап кылганда, "
+"серверге катталган жаңы колдонуучуга автоматтык түрдө жөнөтүлөт."
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Санариптик объект идентификаторлору (DOI) ыйгарыла турган жарыялоо "
+"объекттерин тандаңыз:"
+
+msgid "doi.manager.settings.explainpublicationDoiAutoAssign"
+msgstr "Төмөнкү объекттер түзүлгөндө аларга DOI'ди автоматтык түрдө ыйгаруу:"
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr ""
+"Ар бир жарыялоо түрү үчүн ыңгайлаштырылган суффикс үлгүсүн киргизиңиз. "
+"Ыңгайлаштырылган суффикс үлгүсү суффиксти түзүү үчүн төмөнкү белгилерди "
+"колдоно алат:<br><br> <code>%j.%a</code> Препринттер<br> <code>%j.%a.g%g</"
+"code> Жарыялоо файлдары<br><br> Ыңгайлаштырылган суффикс үлгүлөрү DOI'лерди "
+"түзүүдө жана депозитке коюуда көп учурда көйгөйлөргө алып келерин эске "
+"алыңыз. Ыңгайлаштырылган суффикс үлгүсүн колдонгондо, редакторлор DOI'лерди "
+"түзүп, аларды Crossref сыяктуу каттоо агенттигине депозитке коё алышарын "
+"кылдат текшериңиз. "
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Мисалы, %j.%a 10.1234/server_initials.12345 сыяктуу DOI түзүшү мүмкүн"
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "жарыялоо файлдары үчүн"
+
+msgid "doi.manager.settings.doiSubmissionSuffixPatternRequired"
+msgstr "Препринттер үчүн DOI суффикс үлгүсүн киргизиңиз."
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr ""
+"DOI конфигурациясын өзгөртсөңүз, мурунтан ыйгарылган DOI'лерге таасир "
+"этпейт. DOI конфигурациясы сакталгандан кийин, жаңы жөндөөлөр бар "
+"объекттерге колдонулушу үчүн бардык бар DOI'лерди тазалоо максатында бул "
+"баскычты колдонуңуз."
+
+msgid "doi.manager.settings.doiAssignServerWide.description"
+msgstr ""
+"DOI ыйгарылбаган бардык жарыяланган сервер объекттерине DOI ыйгаруу. Бул "
+"аракетти жеке суффикс конфигурациясы менен колдонууга болбойт. Жогорудагы "
+"DOI конфигурациясын өзгөрткөн болсоңуз, бул аракетти баштоодон мурун "
+"өзгөртүүлөрдү сактаңыз. DOI ыйгаруу сервердеги жарыяланган объекттердин "
+"санына жараша көп убакытты алышы мүмкүн."
+
+msgid "doi.manager.settings.registrationAgency"
+msgstr "Каттоо агенттиги"
+
+msgid "doi.manager.settings.registrationAgency.description"
+msgstr ""
+"DOI'лерди депозитке коюуда колдонгуңуз келген каттоо агенттигин тандаңыз."
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix} менен башталышы керек."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"DOI үлгүсүнүн бир же бир нече бөлүгүндө маалымат жок болгондуктан, DOI түзө "
+"албайсыз."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI чечилбеген үлгүнү камтыгандыктан, аны ыйгарууга болбойт."
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Сиз көрүп жаткан нерсе DOI'дин алдын ала көрүнүшү. DOI'ди ыйгаруу үчүн "
+"кутучаны белгилеп, форманы сактаңыз."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Берилген DOI суффикси башка жарыяланган элемент үчүн колдонулууда. Ар бир "
+"элемент үчүн уникалдуу DOI суффиксин киргизиңиз."
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Бар DOI'ди өчүрүүнү каалайсызбы?"
+
+msgid "doi.editor.assignDoi"
+msgstr "{$pubId} DOI'ин бул {$pubObjectType} үчүн ыйгаруу"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Ыңгайлаштырылган суффикс жок болгондуктан, DOI ыйгарууга болбойт."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "{$pubId} DOI'и чечилбеген үлгүнү камтыгандыктан, аны ыйгарууга болбойт."
+
+msgid "doi.editor.preview.publication"
+msgstr "Бул басылманын DOI'и {$doi} болот."
+
+msgid "doi.editor.preview.objects"
+msgstr "Элемент"
+
+msgid "mailable.editorAssigned.name"
+msgstr "Модератор дайындалды (автоматтык)"
+
+msgid "mailable.editorAssigned.description"
+msgstr ""
+"Бул кат модератор материалга автоматтык түрдө дайындалганда ага жөнөтүлөт."
+
+msgid "manager.preprintPosted.fieldDescription"
+msgstr "Препринт жайгаштырылганда анын авторлоруна кат жөнөтүү же жөнөтпөө."
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr ""
+"Бул кат препринттин жаңы версиясы түзүлгөндө дайындалган модераторлорго "
+"автоматтык түрдө билдирет."
+
+msgid "mailable.submissionAck.description"
+msgstr ""
+"Бул кат автор материал жөнөткөндө жана аны модератор бекитиши керек болгондо "
+"авторго автоматтык түрдө жөнөтүлөт."
+
+msgid "mailable.submissionAckCanPost.description"
+msgstr ""
+"Бул кат автор материал жөнөткөндө жана модерация талап кылынбаганда авторго "
+"автоматтык түрдө жөнөтүлөт. Автор препринтин дароо жайгаштыра алат."
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr ""
+"Төмөнкү маалымат авторлорго Окурмандар үчүн кадамында, алардан табууга жана "
+"модерацияга жардам берүү үчүн ачкыч сөздөр, лицензия маалыматы жана башка "
+"деталдар сыяктуу метаберилиштер суралганда көрсөтүлөт."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr ""
+"Бул кат авторго анын препринти четке кагылганын жана жайгаштырылбай турганын "
+"билдирет."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr ""
+"Кааласаңыз, титулдук барак колдонуучулардын катталуусунун негизинде, баштоо "
+"жана аяктоо күндөрүн кошуп, автоматтык түрдө түзүлүшү мүмкүн. Ошондой эле "
+"Жөндөөлөр > Сервер > Титулдук барак бөлүмүн караңыз."
