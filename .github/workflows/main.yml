@@ -7,6 +7,9 @@ on:
       ['main']
   workflow_dispatch:
 name: ops-main
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   ops:
     runs-on: ubuntu-24.04
