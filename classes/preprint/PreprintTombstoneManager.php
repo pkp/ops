@@ -3,8 +3,8 @@
 /**
  * @file classes/preprint/PreprintTombstoneManager.php
  *
- * Copyright (c) 2014-2021 Simon Fraser University
- * Copyright (c) 2000-2021 John Willinsky
+ * Copyright (c) 2014-2026 Simon Fraser University
+ * Copyright (c) 2000-2026 John Willinsky
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
  *
  * @class PreprintTombstoneManager
@@ -18,12 +18,12 @@ namespace APP\preprint;
 
 use APP\core\Application;
 use APP\facades\Repo;
+use APP\oai\ops\OAIDAO;
 use APP\section\Section;
 use APP\submission\Submission;
 use PKP\config\Config;
 use PKP\context\Context;
 use PKP\db\DAORegistry;
-use PKP\oai\OAIUtils;
 use PKP\plugins\Hook;
 use PKP\tombstone\DataObjectTombstoneDAO;
 
@@ -43,7 +43,7 @@ class PreprintTombstoneManager
 
         $tombstoneDao->deleteByDataObjectId($preprint->getId());
         // insert preprint tombstone
-        $setSpec = $context->getPath() . ':' . OAIUtils::toValidSetSpec($section->getLocalizedAbbrev());
+        $setSpec = OAIDAO::setSpec($context, $section);
         $oaiIdentifier = 'oai:' . Config::getVar('oai', 'repository_id') . ':' . 'preprint/' . $preprint->getId();
         $oaiSetObjectIds = [
             Application::ASSOC_TYPE_SERVER => $context->getId(),
