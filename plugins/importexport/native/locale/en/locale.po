@@ -54,5 +54,10 @@ msgstr ""
 msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Unknown section {$param}"
 
+msgid "plugins.importexport.native.error.missingSection"
+msgstr ""
+"The preprint \"{$preprintTitle}\" was not imported because it does not have a "
+"section."
+
 msgid "plugins.importexport.native.error.unknownUser"
 msgstr "The specified user, \"{$userName}\", does not exist."
