@@ -59,5 +59,12 @@ msgstr ""
 "The preprint \"{$preprintTitle}\" was not imported because it does not have a "
 "section."
 
+msgid "plugins.importexport.native.export.error.sectionAbbrevMissing"
+msgstr ""
+"The preprint \"{$preprintTitle}\" was exported without a section because its "
+"section \"{$sectionTitle}\" does not have an abbreviation. Add an abbreviation "
+"to the section and export the preprint again, or the exported file will not "
+"import."
+
 msgid "plugins.importexport.native.error.unknownUser"
 msgstr "The specified user, \"{$userName}\", does not exist."
