@@ -163,7 +163,7 @@ class OAIDAO extends PKPOAIDAO
             return $server->getPath();
         }
         $sectionSpec = OAIUtils::toValidSetSpec($section->getLocalizedAbbrev() ?? '');
-        return $server->getPath() . ':' . ($sectionSpec !== '' ? $sectionSpec : $section->getId());
+        return $server->getPath() . ':' . ($sectionSpec !== '' ? $sectionSpec : 'section-' . $section->getId());
     }
 
     //

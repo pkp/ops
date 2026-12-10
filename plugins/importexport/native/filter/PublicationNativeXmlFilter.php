@@ -16,6 +16,7 @@
 
 namespace APP\plugins\importexport\native\filter;
 
+use APP\core\Application;
 use APP\facades\Repo;
 use APP\publication\Publication;
 use DOMDocument;
@@ -57,7 +58,14 @@ class PublicationNativeXmlFilter extends \PKP\plugins\importexport\native\filter
         if ($sectionId = $entity->getData('sectionId')) {
             $section = Repo::section()->get($sectionId);
             assert(isset($section));
-            $entityNode->setAttribute('section_ref', $section->getLocalizedAbbrev() ?? '');
+            $sectionAbbrev = $section->getLocalizedAbbrev();
+            if ($sectionAbbrev === null) {
+                $deployment->addWarning(Application::ASSOC_TYPE_PUBLICATION, $entity->getId(), __('plugins.importexport.native.export.error.sectionAbbrevMissing', [
+                    'preprintTitle' => $entity->getLocalizedFullTitle(),
+                    'sectionTitle' => $section->getLocalizedData('title') ?? '',
+                ]));
+            }
+            $entityNode->setAttribute('section_ref', $sectionAbbrev ?? '');
         }
 
         $pages = $entity->getData('pages');
