@@ -195,17 +195,13 @@ class OAIMetadataFormat_DCTest extends PKPTestCase
 
         // Galleys
         $galley = Repo::galley()->newDataObject();
-        /** @var Galley|MockObject */
-        $galley = $this->getMockBuilder(Galley::class)
+        /** @var Galley|Stub */
+        $galley = $this->getStubBuilder(Galley::class)
             ->onlyMethods(['getFileType', 'getBestGalleyId'])
-            ->setProxyTarget($galley)
-            ->getMock();
-        $galley->expects(self::any())
-            ->method('getFileType')
-            ->willReturn('galley-filetype');
-        $galley->expects(self::any())
-            ->method('getBestGalleyId')
-            ->willReturn(98);
+            ->getStub();
+        $galley->method('getFileType')->willReturn('galley-filetype');
+        $galley->method('getBestGalleyId')->willReturn(98);
+
         $galley->setId(98);
         $galley->setData('doiObject', $galleyDoiObject);
         $galley->setData('locale', 'en');
