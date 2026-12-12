@@ -6,7 +6,6 @@
 
 .swiper {
     --swiper-theme-color: @bg-base;
-    --swiper-navigation-color: @text-light;
     --swiper-navigation-size: @triple;
     --swiper-navigation-sides-offset: @half;
 }
@@ -36,10 +35,9 @@
 .swiper-button-next {
     background: transparent;
     border: none;
-    color: var(--swiper-navigation-color);
 
     &:focus-visible {
-        outline: 2px solid var(--swiper-navigation-color);
+        outline: 2px solid @bg-base;
         outline-offset: @half;
     }
 }
