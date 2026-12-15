@@ -34,7 +34,8 @@ class NativeXmlPublicationFilter extends \PKP\plugins\importexport\native\filter
      */
     public function handleElement($node)
     {
-        $context = $this->getDeployment()->getContext();
+        $deployment = $this->getDeployment();
+        $context = $deployment->getContext();
         $sectionAbbrev = $node->getAttribute('section_ref');
         if ($sectionAbbrev === '') {
             $titleNodes = $node->getElementsByTagName('title');
@@ -42,7 +43,11 @@ class NativeXmlPublicationFilter extends \PKP\plugins\importexport\native\filter
         }
         $section = Repo::section()->getCollector()->filterByContextIds([$context->getId()])->filterByAbbrevs([$sectionAbbrev])->getMany()->first();
         if (!$section) {
-            throw new Exception(__('plugins.importexport.native.error.unknownSection', ['param' => $sectionAbbrev]));
+            $titleNodes = $node->getElementsByTagName('title');
+            throw new Exception(__('plugins.importexport.native.import.error.sectionNotFound', [
+                'sectionAbbrev' => $sectionAbbrev,
+                'preprintTitle' => $titleNodes->item(0)?->textContent ?? '',
+            ]));
         }
         return parent::handleElement($node);
     }
@@ -60,20 +65,13 @@ class NativeXmlPublicationFilter extends \PKP\plugins\importexport\native\filter
         $deployment = $this->getDeployment();
         $context = $deployment->getContext();
 
-        $sectionAbbrev = $node->getAttribute('section_ref');
-        if ($sectionAbbrev !== '') {
-            $section = Repo::section()
-                ->getCollector()
-                ->filterByContextIds([$context->getId()])
-                ->filterByAbbrevs([$sectionAbbrev])
-                ->getMany()
-                ->first();
-            if (!$section) {
-                $deployment->addError(Application::ASSOC_TYPE_PUBLICATION, $publication->getId(), __('plugins.importexport.native.error.unknownSection', ['param' => $sectionAbbrev]));
-            } else {
-                $publication->setData('sectionId', $section->getId());
-            }
-        }
+        $section = Repo::section()
+            ->getCollector()
+            ->filterByContextIds([$context->getId()])
+            ->filterByAbbrevs([$node->getAttribute('section_ref')])
+            ->getMany()
+            ->first();
+        $publication->setData('sectionId', $section->getId());
 
         return parent::populateObject($publication, $node);
     }

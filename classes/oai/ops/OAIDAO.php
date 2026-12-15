@@ -176,7 +176,7 @@ class OAIDAO extends PKPOAIDAO
             // server path is already restricted to ascii alphanumeric, '-' and '_'
             return $server->getPath();
         }
-        $sectionSpec = OAIUtils::toValidSetSpec($section->getLocalizedAbbrev() ?? '');
+        $sectionSpec = OAIUtils::toValidSetSpec($section->getLocalizedAbbrev());
         return $server->getPath() . ':' . ($sectionSpec !== '' ? $sectionSpec : 'section-' . $section->getId());
     }
 

@@ -35,8 +35,5 @@ msgstr ""
 msgid "plugins.importexport.native.cliUsage"
 msgstr ""
 
-msgid "plugins.importexport.native.error.unknownSection"
-msgstr ""
-
 msgid "plugins.importexport.native.error.unknownUser"
 msgstr ""
