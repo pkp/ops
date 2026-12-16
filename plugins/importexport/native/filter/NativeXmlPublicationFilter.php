@@ -3,8 +3,8 @@
 /**
  * @file plugins/importexport/native/filter/NativeXmlPublicationFilter.php
  *
- * Copyright (c) 2014-2021 Simon Fraser University
- * Copyright (c) 2000-2021 John Willinsky
+ * Copyright (c) 2014-2026 Simon Fraser University
+ * Copyright (c) 2000-2026 John Willinsky
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
  *
  * @class NativeXmlPublicationFilter
@@ -20,6 +20,7 @@ use APP\core\Application;
 use APP\facades\Repo;
 use APP\publication\Publication;
 use DOMElement;
+use Exception;
 use PKP\filter\Filter;
 use PKP\plugins\importexport\native\filter\PKPNativeFilterHelper;
 
@@ -36,14 +37,19 @@ class NativeXmlPublicationFilter extends \PKP\plugins\importexport\native\filter
         $deployment = $this->getDeployment();
         $context = $deployment->getContext();
         $sectionAbbrev = $node->getAttribute('section_ref');
-        if ($sectionAbbrev !== '') {
-            $section = Repo::section()->getCollector()->filterByContextIds([$context->getId()])->filterByAbbrevs([$sectionAbbrev])->getMany()->first();
-            if (!$section) {
-                $deployment->addError(Application::ASSOC_TYPE_SUBMISSION, null, __('plugins.importexport.native.error.unknownSection', ['param' => $sectionAbbrev]));
-            } else {
-                return parent::handleElement($node);
-            }
+        if ($sectionAbbrev === '') {
+            $titleNodes = $node->getElementsByTagName('title');
+            throw new Exception(__('plugins.importexport.native.error.missingSection', ['preprintTitle' => $titleNodes->item(0)?->textContent ?? '']));
         }
+        $section = Repo::section()->getCollector()->filterByContextIds([$context->getId()])->filterByAbbrevs([$sectionAbbrev])->getMany()->first();
+        if (!$section) {
+            $titleNodes = $node->getElementsByTagName('title');
+            throw new Exception(__('plugins.importexport.native.import.error.sectionNotFound', [
+                'sectionAbbrev' => $sectionAbbrev,
+                'preprintTitle' => $titleNodes->item(0)?->textContent ?? '',
+            ]));
+        }
+        return parent::handleElement($node);
     }
 
     /**
@@ -59,20 +65,13 @@ class NativeXmlPublicationFilter extends \PKP\plugins\importexport\native\filter
         $deployment = $this->getDeployment();
         $context = $deployment->getContext();
 
-        $sectionAbbrev = $node->getAttribute('section_ref');
-        if ($sectionAbbrev !== '') {
-            $section = Repo::section()
-                ->getCollector()
-                ->filterByContextIds([$context->getId()])
-                ->filterByAbbrevs([$sectionAbbrev])
-                ->getMany()
-                ->first();
-            if (!$section) {
-                $deployment->addError(Application::ASSOC_TYPE_PUBLICATION, $publication->getId(), __('plugins.importexport.native.error.unknownSection', ['param' => $sectionAbbrev]));
-            } else {
-                $publication->setData('sectionId', $section->getId());
-            }
-        }
+        $section = Repo::section()
+            ->getCollector()
+            ->filterByContextIds([$context->getId()])
+            ->filterByAbbrevs([$node->getAttribute('section_ref')])
+            ->getMany()
+            ->first();
+        $publication->setData('sectionId', $section->getId());
 
         return parent::populateObject($publication, $node);
     }

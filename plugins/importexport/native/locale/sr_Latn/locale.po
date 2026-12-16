@@ -69,9 +69,6 @@ msgstr ""
 "{$scriptName} {$pluginName} import [xmlFileName] [journal_path]\n"
 "\tissue_id [issueId] section_abbrev [abbrev]"
 
-msgid "plugins.importexport.native.error.unknownSection"
-msgstr ""
-
 msgid "plugins.importexport.native.error.unknownUser"
 msgstr "Navedeni korisnik, \"{$userName}\", ne postoji."
 
