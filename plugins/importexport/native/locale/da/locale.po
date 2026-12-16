@@ -75,8 +75,5 @@ msgstr ""
 "{$scriptName} {$pluginName} importere [xmlFileName] [journal_path]\n"
 "issue_id [issueId] section_abbrev [abbrev]\n"
 
-msgid "plugins.importexport.native.error.unknownSection"
-msgstr "Ukendt sektion {$param}"
-
 msgid "plugins.importexport.native.error.unknownUser"
 msgstr "Den angivne bruger, \"{$userName}\", eksisterer ikke."
