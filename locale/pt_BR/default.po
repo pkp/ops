@@ -67,7 +67,7 @@ msgstr ""
 "submissions#authorGuidelines\">Diretrizes do Autor</a>. Os autores devem <a "
 "href=\"{$indexUrl}/{$contextPath}/user/register\"> se registrar</a> antes de "
 "submeter ou, se já estão registrados, podem simplesmente <a href="
-"\"{$indexUrl}/index/log in\"> logar </a> e começar o processo."
+"\"{$indexUrl}/index/login\"> logar </a> e começar o processo."
 
 #, fuzzy
 msgid "default.contextSettings.forLibrarians"
