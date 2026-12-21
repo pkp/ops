@@ -347,7 +347,7 @@ msgstr ""
 "und PostgreSQL getestet, obwohl andere Datenbankmanagementsysteme, die von "
 "<a href=\"http://adodb.sourceforge.net/\" target=\"_blank\">ADOdb</a> "
 "funktionieren (ganz oder teilweise). Kompatibilitätsberichte und/oder Code-"
-"Patches für alternative DBMS können an das OPS-Team geschickt werden.</p>>"
+"Patches für alternative DBMS können an das OPS-Team geschickt werden.</p>"
 
 msgid "installer.preInstallationInstructions"
 msgstr ""
