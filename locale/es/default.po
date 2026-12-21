@@ -51,8 +51,8 @@ msgstr ""
 "políticas, así como la <a href=\"{$indexUrl}/{$contextPath}/about/"
 "submissions#authorGuidelines\">Directrices del autor</a>. Los autores deben "
 "<a href=\"{$indexUrl}/{$contextPath}/user/register\"> registrarse</a> antes "
-"de enviar o, si ya está registrado, pueden simplemente <a href=\"{$ "
-"indexUrl}/index/log in\">iniciar sesión </a> y comenzar el proceso."
+"de enviar o, si ya está registrado, pueden simplemente <a href=\"{$"
+"indexUrl}/index/login\">iniciar sesión </a> y comenzar el proceso."
 
 #, fuzzy
 msgid "default.contextSettings.forLibrarians"
