@@ -33,6 +33,7 @@ class SubmissionFilters extends PKPSubmissionFilters
             ->addSectionFields()
             ->addAssignedTo()
             ->addCategories()
+            ->addDateSubmitted()
             ->addDaysSinceLastActivity()
         ;
     }
