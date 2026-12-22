@@ -16,8 +16,7 @@ msgstr "New Submission"
 
 msgid "author.competingInterests"
 msgstr ""
-"Competing interests <a target=\"_new\" class=\"action\" href="
-"\"{$competingInterestGuidelinesUrl}\">CI Policy</a>"
+"Competing Interests"
 
 msgid "author.submit.startHereLink"
 msgstr ""
