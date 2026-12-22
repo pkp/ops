@@ -45,6 +45,11 @@ class SubmissionController extends \PKP\API\v1\submissions\PKPSubmissionControll
         $this->requiresSubmissionAccess[] = 'relatePublication';
         $this->requiresProductionStageAccess[] = 'relatePublication';
         $this->productionStageAccessRoles[] = Role::ROLE_ID_AUTHOR;
+        // Authors may create a version of a posted preprint, which they may not edit
+        $this->requiresPublicationWriteAccess = array_diff(
+            $this->requiresPublicationWriteAccess,
+            $this->requiresPublishAccess
+        );
         $this->requiresSubmissionAccess[] = 'getPublicationIssueForm';
     }
 
