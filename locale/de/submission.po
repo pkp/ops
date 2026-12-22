@@ -73,7 +73,7 @@ msgid "publication.invalidSection"
 msgstr "Der Abschnitt für diese Version konnte nicht gefunden werden."
 
 msgid "publication.inactiveSection"
-msgstr "{$abschnitt} (inaktiv)"
+msgstr "{$section} (inaktiv)"
 
 msgid "preprint.entry"
 msgstr "Preprint-Eintrag"
