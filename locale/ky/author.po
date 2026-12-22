@@ -45,11 +45,6 @@ msgstr "Препринтиңиздин аннотациясын киргизиң
 msgid "author.submit"
 msgstr "Жаңы материал"
 
-msgid "author.competingInterests"
-msgstr ""
-"Кызыкчылыктардын кагылышуусу <a target=\"_new\" class=\"action\" href=\""
-"{$competingInterestGuidelinesUrl}\">КК саясаты</a>"
-
 msgid "author.submit.nextSteps"
 msgstr "Кийинки кадамдар"
 

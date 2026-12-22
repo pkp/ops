@@ -75,7 +75,7 @@ msgstr ""
 "\tissue_id [issueId] section_abbrev [abbrev]\n"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "El usuario/a especificado (\"{$userName}\") no existe."
+msgstr "Se debe proporcionar un usuario/a a través del parámetro de comando --user_name o -u."
 
 #~ msgid "plugins.importexport.native.export"
 #~ msgstr "Exportar"

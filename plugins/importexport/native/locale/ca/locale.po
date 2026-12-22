@@ -70,4 +70,4 @@ msgstr ""
 "\tissue_id [issueId] section_abbrev [abbrev]\n"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "L'usuari/ària especificat (\"{$userName}\") no existeix."
+msgstr "S'ha de proporcionar un usuari/ària mitjançant el paràmetre d'ordre --user_name o -u."

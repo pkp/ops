@@ -14,11 +14,6 @@ msgstr ""
 msgid "author.submit"
 msgstr "Nový příspěvek"
 
-msgid "author.competingInterests"
-msgstr ""
-"Konflikt zájmů <a target=\"_new\" class=\"action\" href=\""
-"{$competingInterestGuidelinesUrl}\">Zásady pro konflikt zájmů</a>"
-
 msgid "author.submit.startHereLink"
 msgstr ""
 "Pro přechod k prvnímu z pěti kroků odesílání příspěvku <a href=\"{$submitUrl}"

@@ -8,9 +8,6 @@ msgstr ""
 msgid "author.submit"
 msgstr ""
 
-msgid "author.competingInterests"
-msgstr ""
-
 msgid "author.submit.startHereLink"
 msgstr ""
 

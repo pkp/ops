@@ -72,4 +72,4 @@ msgstr ""
 ""
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "A kiválaszott felhasználó \"{$userName}\", nem létezik."
+msgstr "A kiválasztott felhasználó nem létezik."
