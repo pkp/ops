@@ -16,11 +16,6 @@ msgstr ""
 msgid "author.submit"
 msgstr "Новий контент"
 
-msgid "author.competingInterests"
-msgstr ""
-"Конфлікт інтересів <a target=\"_new\" class=\"action\" href=\""
-"{$competingInterestGuidelinesUrl}\">Політика КІ</a>"
-
 msgid "author.submit.startHereLink"
 msgstr ""
 "<a href=\"{$submitUrl}\" class=\"action\">Клікніть сюди</a> для переходу до "

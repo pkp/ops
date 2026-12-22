@@ -70,7 +70,7 @@ msgstr ""
 "\tissue_id [issueId] section_abbrev [abbrev]"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Navedeni korisnik, \"{$userName}\", ne postoji."
+msgstr "Korisnik mora biti naveden pomoću parametra komandne linije --user_name ili -u."
 
 #~ msgid "plugins.importexport.native.cliError"
 #~ msgstr "GREŠKA:"

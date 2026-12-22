@@ -69,4 +69,4 @@ msgstr ""
 "\tissue_id [issueId] section_abbrev [abbrev]\n"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Zadaný používateľ \"{$userName}\" neexistuje."
+msgstr "Zadaný používateľ neexistuje."

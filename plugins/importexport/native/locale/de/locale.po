@@ -74,5 +74,5 @@ msgstr ""
 
 msgid "plugins.importexport.native.error.unknownUser"
 msgstr ""
-"Der angegebene Nutzer/die angegebene Nutzerin, \"{$userName}\", existiert "
-"nicht."
+"Ein/e Nutzer/in muss über die Verwendung der --user_name oder -u Befehlsparameter angegeben werden"
+"."

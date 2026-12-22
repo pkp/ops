@@ -15,11 +15,6 @@ msgstr ""
 msgid "author.submit"
 msgstr "Нов материал"
 
-msgid "author.competingInterests"
-msgstr ""
-"Конфликт на интереси: <a target=\"_new\" class=\"action\" href=\""
-"{$competingInterestGuidelinesUrl}\">Правила за КИ</a>"
-
 msgid "author.submit.startHereLink"
 msgstr ""
 "<a href=\"{$submitUrl}\" class=\"action\">Щракнете тук</a>, за да преминете "

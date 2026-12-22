@@ -59,4 +59,4 @@ msgstr ""
 "[xmlFileName] [journal_path]  issue_id [issueId] section_abbrev [abbrev]"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "کاربر ذکر شده \"{$userName}\" وجود ندارد."
+msgstr "کاربر ذکر شده وجود ندارد."

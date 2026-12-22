@@ -72,4 +72,4 @@ msgstr ""
 "\tissue_id [IdВыпуска] section_abbrev [АббревиатураРаздела]\n"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Указанный пользователь, «{$userName}», не существует."
+msgstr "Пользователь должен быть указан с помощью параметра --user_name или -u."
