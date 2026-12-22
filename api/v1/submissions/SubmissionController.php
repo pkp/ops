@@ -48,7 +48,7 @@ class SubmissionController extends \PKP\API\v1\submissions\PKPSubmissionControll
         // Authors may create a version of a posted preprint, which they may not edit
         $this->requiresPublicationWriteAccess = array_diff(
             $this->requiresPublicationWriteAccess,
-            $this->requiresPublishAccess
+            ['versionPublication', 'publishPublication', 'unpublishPublication']
         );
         $this->requiresSubmissionAccess[] = 'getPublicationIssueForm';
     }
