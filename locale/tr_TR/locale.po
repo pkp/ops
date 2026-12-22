@@ -289,7 +289,7 @@ msgstr ""
 "{$ojsVersion} sürümünü kullanır. Yazılım hakkında daha fazla bilgi edinmek "
 "için <a href=\"http://pkp.sfu.ca/\">PKP'nin web sitesini</a> ziyaret edin. "
 "Lütfen sunucu ve ön baskıların gönderilmesi ile ilgili sorularınız için "
-"doğrudan <a href=\"{$contactUrl}\">sunucuyla</a> iletişime geçin."
+"doğrudan sunucuyla iletişime geçin."
 
 msgid "help.goToEditPage"
 msgstr "{$sectionTitle} Düzenle"
