@@ -78,4 +78,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Tuntematon osasto  {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Annettua käyttäjää \"{$userName}\" ei ole olemassa."
+msgstr "Käyttäjä on annettava käyttämällä valitsinta --user_name tai -u."

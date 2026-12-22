@@ -79,4 +79,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Ukendt sektion {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Den angivne bruger, \"{$userName}\", eksisterer ikke."
+msgstr "Der skal angives en bruger ved at benytte --user_name eller -u kommando-parametrene."

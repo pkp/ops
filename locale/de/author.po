@@ -19,8 +19,7 @@ msgstr "Neue Einreichung"
 
 msgid "author.competingInterests"
 msgstr ""
-"Konkurrierende Interessen <a target=\"_new\" class=\"action\" href="
-"\"{$competingInterestGuidelinesUrl}\">CI Policy</a>"
+"Konkurrierende Interessen"
 
 msgid "author.submit.startHereLink"
 msgstr ""

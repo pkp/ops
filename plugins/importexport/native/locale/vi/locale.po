@@ -72,4 +72,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Chuyên mục không xác định {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Người dùng được chỉ định, \"{$userName}\", không tồn tại."
+msgstr "Người dùng được chỉ định không tồn tại."

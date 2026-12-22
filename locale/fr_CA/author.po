@@ -17,8 +17,7 @@ msgstr "Nouvelle soumission"
 
 msgid "author.competingInterests"
 msgstr ""
-"Intérêts conflictuels <a target=\"_new\" class=\"action\" href="
-"\"{$competingInterestGuidelinesUrl}\">Politique de CI</a>"
+"Intérêts conflictuels"
 
 msgid "author.submit.startHereLink"
 msgstr ""

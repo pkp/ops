@@ -78,4 +78,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Secțiune necunoscută {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Utilizatorul specificat, \"{$userName}\", nu există."
+msgstr "Utilizatorul specificat nu există."
