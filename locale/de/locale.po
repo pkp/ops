@@ -89,7 +89,7 @@ msgid "submission.numberOfVersions"
 msgstr "Versionen: {$numberOfVersions}"
 
 msgid "submission.dates"
-msgstr "Eingereicht {$eingereicht} - Veröffentlicht {$veröffentlicht}"
+msgstr "Eingereicht {$submitted} - Veröffentlicht {$published}"
 
 msgid "publication.galley.downloads"
 msgstr "Downloads: {$downloads}"
