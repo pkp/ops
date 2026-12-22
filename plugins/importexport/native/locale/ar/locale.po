@@ -62,4 +62,4 @@ msgstr ""
 ""
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "المستخدم المحدد: \"{$userName}\"غير موجود."
+msgstr "لا بد من إعطاء اسم المستخدم باستعمال العامل --user_name أو -u بشكله المختصر."
