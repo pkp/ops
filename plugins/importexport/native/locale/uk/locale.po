@@ -74,4 +74,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Невідомий розділ {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Вказаний користувач, \"{$userName}\", не існує."
+msgstr "Користувач повинен бути вказаний за допомогою параметра команди --user_name або -u."

@@ -76,7 +76,7 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Seção desconhecida {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "O usuário informado, \"{$userName}\", não existe."
+msgstr "Um usuário deve ser fornecido usando o parâmetro de comando --user_name ou -u."
 
 #~ msgid "plugins.importexport.native.export"
 #~ msgstr "Exportar"

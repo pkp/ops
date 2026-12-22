@@ -55,4 +55,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Unknown section {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "The specified user, \"{$userName}\", does not exist."
+msgstr "A user must be provided by using the --user_name or -u command parameter."

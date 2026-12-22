@@ -73,7 +73,7 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr ""
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Navedeni korisnik, \"{$userName}\", ne postoji."
+msgstr "Navedeni korisnik ne postoji."
 
 #~ msgid "plugins.importexport.native.cliError"
 #~ msgstr "GREŠKA:"

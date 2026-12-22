@@ -72,4 +72,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Neznáma sekcia {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Zadaný používateľ \"{$userName}\" neexistuje."
+msgstr "Zadaný používateľ neexistuje."

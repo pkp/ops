@@ -19,7 +19,7 @@ msgid "author.submit"
 msgstr "New Submission"
 
 msgid "author.competingInterests"
-msgstr "Competing interests <a target=\"_new\" class=\"action\" href=\"{$competingInterestGuidelinesUrl}\">CI Policy</a>"
+msgstr "Competing Interests"
 
 msgid "author.submit.startHereLink"
 msgstr "<a href=\"{$submitUrl}\" class=\"action\">Click here</a> to go to step one of the five-step submission process."

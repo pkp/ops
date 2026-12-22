@@ -76,4 +76,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Neznámá sekce {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Zadaný úživatel \"{$userName}\" neexistuje."
+msgstr "Uživatel musí být zadán pomocí parametru --user_name nebo -u."

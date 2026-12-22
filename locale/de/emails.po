@@ -108,7 +108,7 @@ msgstr ""
 "<br />\n"
 "Wenn Sie Fragen haben, kontaktieren Sie mich bitte.<br />\n"
 "<br />\n"
-"{$signature}"
+"{$contextSignature}"
 
 msgid "emails.submissionAckCanPost.subject"
 msgstr "Einreichungsbestätigung"

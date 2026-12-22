@@ -62,4 +62,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "بخش ناشناس {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "کاربر ذکر شده \"{$userName}\" وجود ندارد."
+msgstr "کاربر ذکر شده وجود ندارد."

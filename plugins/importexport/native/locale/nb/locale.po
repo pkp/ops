@@ -76,4 +76,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Ukjent seksjon {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Brukeren du spesifiserte, «{$userName}», finnes ikke."
+msgstr "Brukeren du spesifiserte finnes ikke."

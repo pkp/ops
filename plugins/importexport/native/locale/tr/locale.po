@@ -73,4 +73,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Bilinmeyen bölüm {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Belirtilen kullanıcı \"{$userName}\" mevcut değil."
+msgstr "Bir kullanıcı --user_name veya -u komut parametresi kullanılarak sağlanmalıdır."

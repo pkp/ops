@@ -17,8 +17,7 @@ msgstr "Uusi käsikirjoitus"
 
 msgid "author.competingInterests"
 msgstr ""
-"Sidonnaisuudet <a target=\"_new\" class=\"action\" href="
-"\"{$competingInterestGuidelinesUrl}\">Sidonnaisuuksien ilmoittaminen</a>"
+"Sidonnaisuudet"
 
 msgid "author.submit.startHereLink"
 msgstr ""

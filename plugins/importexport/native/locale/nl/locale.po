@@ -76,4 +76,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Onbekende sectie {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "De opgegeven gebruiker \"{$userName} bestaat niet."
+msgstr "Er moet een gebruiker worden opgegeven met de parameter --user_name of -u."

@@ -75,4 +75,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Ismeretlen rovat {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "A kiválaszott felhasználó \"{$userName}\", nem létezik."
+msgstr "A kiválasztott felhasználó nem létezik."

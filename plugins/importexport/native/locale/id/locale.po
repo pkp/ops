@@ -72,4 +72,4 @@ msgid "plugins.importexport.native.error.unknownSection"
 msgstr "Bagian Tak Diketahui {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Pengguna yang dimaksud,  \"{$userName}\", tidak ada."
+msgstr "Pengguna yang dimaksud tidak ada."

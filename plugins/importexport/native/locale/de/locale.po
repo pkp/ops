@@ -77,5 +77,5 @@ msgstr "Unbekannte Rubrik {$param}"
 
 msgid "plugins.importexport.native.error.unknownUser"
 msgstr ""
-"Der angegebene Nutzer/die angegebene Nutzerin, \"{$userName}\", existiert "
+"Der angegebene Nutzer/die angegebene Nutzerin existiert "
 "nicht."
