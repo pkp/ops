@@ -73,4 +73,4 @@ msgstr ""
 "\tissue_id [issueId] section_abbrev [abbrev]\n"
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "L'utilisatrice ou utilisateur spécifié, « {$userName] », n'existe pas."
+msgstr "L'utilisatrice ou utilisateur spécifié, « {$userName} », n'existe pas."
