@@ -416,11 +416,11 @@
 			{if $citation}
 				<div class="item citation">
 					<section class="sub_item citation_display">
-						<h2 class="label">
+						<h2 id="howToCiteHeading" class="label">
 							{translate key="submission.howToCite"}
 						</h2>
 						<div class="value">
-							<div id="citationOutput" role="region" aria-live="polite">
+							<div id="citationOutput" role="region" aria-live="polite" aria-labelledby="howToCiteHeading">
 								{$citation}
 							</div>
 							<div class="citation_formats">
