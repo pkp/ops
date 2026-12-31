@@ -424,15 +424,17 @@
 								{$citation}
 							</div>
 							<div class="citation_formats">
-								<button class="cmp_button citation_formats_button" aria-controls="cslCitationFormats" aria-expanded="false" data-csl-dropdown="true">
+								<button class="cmp_button citation_formats_button" aria-controls="cslCitationFormats" aria-expanded="false" data-csl-dropdown="true" data-selected-label="{translate key="plugins.generic.citationStyleLanguage.citationFormatSelected"}" aria-describedby="cslCitationFormatSelected">
 									{translate key="submission.howToCite.citationFormats"}
 								</button>
+								<span id="cslCitationFormatSelected" hidden></span>
 								<div id="cslCitationFormats" class="citation_formats_list" aria-hidden="true">
 									<ul class="citation_formats_styles">
 										{foreach from=$citationStyles item="citationStyle"}
 											<li>
 												<a
 													aria-controls="citationOutput"
+													{if $citationStyle.id === $citationPrimaryStyle}aria-current="true"{/if}
 													href="{url page="citationstylelanguage" op="get" path=$citationStyle.id params=$citationArgs}"
 													data-load-citation
 													data-json-href="{url page="citationstylelanguage" op="get" path=$citationStyle.id params=$citationArgsJson}"
